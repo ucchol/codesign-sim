@@ -27,7 +27,6 @@ PRIORS = {
     "uncore_mm2": (80.0, 50.0, 120.0, "PCIe, media, misc IO, mm^2"),
     "hbm_pj_per_bit": (3.5, 2.5, 5.0, "HBM3/3e access energy incl. PHY, pJ/bit"),
     "link_pj_per_bit": (5.0, 3.0, 8.0, "SerDes energy, pJ/bit"),
-    "sram_pj_per_bit": (0.15, 0.08, 0.3, "large SRAM read energy, pJ/bit"),
     "static_w_per_mm2": (0.08, 0.05, 0.12, "leakage + clock + idle uncore, W/mm^2"),
     "wafer_usd": (17000.0, 12000.0, 25000.0, "300 mm N4 class wafer"),
     "d0_per_cm2": (0.10, 0.07, 0.15, "defect density, negative binomial alpha=3"),

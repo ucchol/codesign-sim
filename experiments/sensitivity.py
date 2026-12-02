@@ -43,6 +43,7 @@ def main():
     designs = Counter(tuple(r["design"].values()) for r in rows)
     summary = {
         "n": N,
+        "n_priors": len(ppa.PRIORS),
         "nominal_design": {a: float(b) for a, b in nominal.design.items()},
         "nominal_gain": float(np.exp(nominal.value)),
         "most_common_designs": [dict(design=dict(zip(["tflops", "sram_mb", "hbm_stacks", "link_gbps"], d)),

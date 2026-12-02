@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>codesign-sim: AI accelerator and software co-design</title>
+<meta name="description" content="Model an AI accelerator, deploy Llama 3 and DLRM on it, and let a Stackelberg game choose the chip.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap masthead-row">
+    <a class="wordmark" href="./">codesign-sim</a>
+    <nav class="ext">
+      <a href="https://github.com/ucchol/codesign-sim">Source on GitHub</a>
+      <a href="https://github.com/ucchol/codesign-sim/blob/main/docs/model.md">How the model works</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero wrap" aria-labelledby="hero-title">
+  <div class="hero-copy">
+    <h1 id="hero-title">Design the chip by predicting the software that will run on it</h1>
+    <p class="lede">An analytical model of AI accelerators, from silicon area and power to Llama 3 and DLRM performance. A Stackelberg game picks the design. The architect leads, and every workload owner answers with their best deployment.</p>
+    <p class="claim" id="hero-claim">Against an H100 class reference, the game's chip delivers <strong id="hero-gain">1.42x</strong> more work per dollar across Llama 3 70B serving, Llama 3 70B training and DLRM inference.</p>
+  </div>
+  <figure class="floorplans" aria-label="Die floorplans drawn to the same scale">
+    <div class="fp"><svg id="fp-ref" role="img" aria-label="Reference floorplan"></svg><figcaption id="fp-ref-cap"></figcaption></div>
+    <div class="fp"><svg id="fp-opt" role="img" aria-label="Chosen design floorplan"></svg><figcaption id="fp-opt-cap"></figcaption></div>
+    <div class="fp-legend">
+      <span><i class="sw compute"></i>Compute</span><span><i class="sw sram"></i>SRAM</span>
+      <span><i class="sw hbm"></i>HBM stack</span><span><i class="sw serdes"></i>Scale-up SerDes</span><span><i class="sw uncore"></i>Uncore</span>
+      <span class="note">Both drawn to one scale from the PPA model.</span>
+    </div>
+  </figure>
+</section>
+
+<div class="tabs wrap" role="tablist" aria-label="Tools">
+  <button role="tab" aria-selected="true" aria-controls="p-sim" id="t-sim">Simulate</button>
+  <button role="tab" aria-selected="false" aria-controls="p-whatif" id="t-whatif">What-if</button>
+  <button role="tab" aria-selected="false" aria-controls="p-game" id="t-game">Co-design game</button>
+  <button role="tab" aria-selected="false" aria-controls="p-shard" id="t-shard">Sharding game</button>
+  <button role="tab" aria-selected="false" aria-controls="p-verify" id="t-verify">Verification</button>
+</div>
+
+<!-- Simulate -->
+<section class="panel wrap" role="tabpanel" id="p-sim" aria-labelledby="t-sim">
+  <form class="rail" id="sim-form" autocomplete="off">
+    <fieldset>
+      <legend>Workload</legend>
+      <label>Model <select name="model"></select></label>
+      <div class="seg" role="radiogroup" aria-label="Mode">
+        <label><input type="radio" name="mode" value="serve" checked><span>Serve</span></label>
+        <label><input type="radio" name="mode" value="train"><span>Train</span></label>
+      </div>
+      <label>Accelerator <select name="hw"></select></label>
+    </fieldset>
+    <fieldset class="serve-only">
+      <legend>Deployment</legend>
+      <label>Tensor parallel <select name="tp"><option>1</option><option>2</option><option>4</option><option selected>8</option></select></label>
+      <label>Pipeline stages <select name="pp"><option selected>1</option><option>2</option><option>4</option></select></label>
+      <label class="moe-only">Experts <select name="ep"><option value="1">Split each expert (TP)</option><option value="tp">One group per device (EP)</option></select></label>
+      <label>Concurrent requests <input name="batch" type="number" min="1" max="4096" value="64"></label>
+      <label>Prompt tokens <input name="prompt" type="number" min="1" max="131072" value="2048"></label>
+      <label>Output tokens <input name="gen" type="number" min="1" max="32768" value="512"></label>
+      <label>Weights <select name="wq"><option value="bf16">BF16</option><option value="fp8">FP8</option></select></label>
+      <label>KV cache <select name="kvq"><option value="bf16">BF16</option><option value="fp8">FP8</option></select></label>
+    </fieldset>
+    <fieldset class="train-only" hidden>
+      <legend>Parallelism</legend>
+      <label>Sequence length <input name="seq" type="number" value="8192"></label>
+      <label>Global batch (sequences) <input name="gb" type="number" value="1024"></label>
+      <label>Tensor parallel <select name="ttp"><option>1</option><option>2</option><option>4</option><option selected>8</option></select></label>
+      <label>Pipeline stages <select name="tpp"><option>1</option><option selected>2</option><option>4</option><option>8</option><option>16</option></select></label>
+      <label>Data parallel <input name="tdp" type="number" min="1" value="64"></label>
+      <label>Micro batch <select name="mbs"><option selected>1</option><option>2</option><option>4</option></select></label>
+      <label>Interleaving <select name="vpp"><option selected>1</option><option>2</option><option>4</option><option>8</option></select></label>
+      <label>Recompute <select name="rc"><option value="none">None</option><option value="selective">Attention only</option><option value="full">Full</option></select></label>
+    </fieldset>
+  </form>
+  <div class="results" id="sim-out" aria-live="polite"></div>
+</section>
+
+<!-- What-if -->
+<section class="panel wrap" role="tabpanel" id="p-whatif" aria-labelledby="t-whatif" hidden>
+  <form class="rail" id="wi-form" autocomplete="off">
+    <fieldset>
+      <legend>Start from</legend>
+      <label>Accelerator <select name="hw"></select></label>
+      <label>Workload <select name="wl"></select></label>
+    </fieldset>
+    <fieldset>
+      <legend>Scale a resource</legend>
+      <label>Compute <output name="o_compute">1.0x</output><input type="range" name="compute" min="-1" max="2" step="0.1" value="0"></label>
+      <label>HBM bandwidth <output name="o_bandwidth">1.0x</output><input type="range" name="bandwidth" min="-1" max="2" step="0.1" value="0"></label>
+      <label>HBM capacity <output name="o_capacity">1.0x</output><input type="range" name="capacity" min="-1" max="2" step="0.1" value="0"></label>
+      <label>Scale-up links <output name="o_interconnect">1.0x</output><input type="range" name="interconnect" min="-1" max="2" step="0.1" value="0"></label>
+      <label>On chip SRAM <output name="o_sram">1.0x</output><input type="range" name="sram" min="-1" max="3" step="0.1" value="0"></label>
+      <button type="button" id="wi-reset" class="quiet">Reset to 1x</button>
+    </fieldset>
+  </form>
+  <div class="results" id="wi-out" aria-live="polite"></div>
+</section>
+
+<!-- Game -->
+<section class="panel wrap" role="tabpanel" id="p-game" aria-labelledby="t-game" hidden>
+  <form class="rail" id="g-form" autocomplete="off">
+    <fieldset>
+      <legend>Fleet mix</legend>
+      <label>Llama 3 70B serving <output name="o_w0">1</output><input type="range" name="w0" min="0" max="4" step="0.5" value="1"></label>
+      <label>Llama 3 70B training <output name="o_w1">1</output><input type="range" name="w1" min="0" max="4" step="0.5" value="1"></label>
+      <label>DLRM inference <output name="o_w2">1</output><input type="range" name="w2" min="0" max="4" step="0.5" value="1"></label>
+    </fieldset>
+    <fieldset>
+      <legend>How software responds</legend>
+      <div class="stack-radio">
+        <label><input type="radio" name="fm" value="sse" checked><span>Perfectly tuned (strong Stackelberg)</span></label>
+        <label><input type="radio" name="fm" value="qse"><span>Boundedly rational (quantal response)</span></label>
+        <label><input type="radio" name="fm" value="team"><span>Architect also picks the configs</span></label>
+      </div>
+      <label class="qse-only">Rationality λ <output name="o_lam">3</output><input type="range" name="lam" min="0" max="2" step="0.05" value="0.477"></label>
+    </fieldset>
+    <button type="button" id="g-run" class="primary">Solve the game</button>
+    <p class="hint">Searches 1,344 chip designs. Each workload re-optimises its deployment on every design.</p>
+  </form>
+  <div class="results" id="g-out" aria-live="polite"></div>
+</section>
+
+<!-- Sharding -->
+<section class="panel wrap" role="tabpanel" id="p-shard" aria-labelledby="t-shard" hidden>
+  <form class="rail" id="s-form" autocomplete="off">
+    <fieldset>
+      <legend>Instance</legend>
+      <label>Embedding tables <output name="o_n">12</output><input type="range" name="n" min="4" max="18" value="12"></label>
+      <label>Devices <output name="o_m">4</output><input type="range" name="m" min="2" max="6" value="4"></label>
+      <label>Pooling skew <output name="o_skew">1.1</output><input type="range" name="skew" min="0.6" max="3" step="0.1" value="1.1"></label>
+      <button type="button" id="s-new" class="quiet">Draw new tables</button>
+    </fieldset>
+    <fieldset>
+      <legend>Place the tables</legend>
+      <button type="button" id="s-brd" class="primary">Let each table move selfishly</button>
+      <button type="button" id="s-lpt">Plan with LPT</button>
+      <button type="button" id="s-opt">Find the optimum</button>
+    </fieldset>
+  </form>
+  <div class="results" id="s-out" aria-live="polite"></div>
+</section>
+
+<!-- Verification -->
+<section class="panel wrap prose" role="tabpanel" id="p-verify" aria-labelledby="t-verify" hidden>
+  <div id="v-out"></div>
+</section>
+</main>
+
+<footer class="wrap foot">
+  <p>Built by Asif, PhD student in Computer Science at UTEP. Numbers are model predictions, not vendor measurements. Peak figures are dense and come from vendor datasheets.</p>
+</footer>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

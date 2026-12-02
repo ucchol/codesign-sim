@@ -1,0 +1,279 @@
+{
+ "llm-serve": {
+  "baseline_config": {
+   "tp": 4,
+   "batch": 128,
+   "wq": "fp8"
+  },
+  "baseline_throughput": 925.3941859678085,
+  "compute": {
+   "retuned_speedup": 1.1939318847539684,
+   "fixed_speedup": 1.1939318847539684,
+   "new_config": {
+    "tp": 4,
+    "batch": 128,
+    "wq": "fp8"
+   }
+  },
+  "bandwidth": {
+   "retuned_speedup": 1.3544686880132257,
+   "fixed_speedup": 1.2629584470380237,
+   "new_config": {
+    "tp": 2,
+    "batch": 64,
+    "wq": "fp8"
+   }
+  },
+  "capacity": {
+   "retuned_speedup": 1.2508964542796563,
+   "fixed_speedup": 1.0,
+   "new_config": {
+    "tp": 2,
+    "batch": 128,
+    "wq": "fp8"
+   }
+  },
+  "interconnect": {
+   "retuned_speedup": 1.087976118355968,
+   "fixed_speedup": 1.087976118355968,
+   "new_config": {
+    "tp": 4,
+    "batch": 128,
+    "wq": "fp8"
+   }
+  },
+  "sram": {
+   "retuned_speedup": 1.0003752938364676,
+   "fixed_speedup": 1.0003752938364676,
+   "new_config": {
+    "tp": 4,
+    "batch": 128,
+    "wq": "fp8"
+   }
+  }
+ },
+ "llm-serve-interactive": {
+  "baseline_config": {
+   "tp": 4,
+   "batch": 64,
+   "wq": "fp8"
+  },
+  "baseline_throughput": 731.3772181939391,
+  "compute": {
+   "retuned_speedup": 1.1473116367817247,
+   "fixed_speedup": 1.1473116367817247,
+   "new_config": {
+    "tp": 4,
+    "batch": 64,
+    "wq": "fp8"
+   }
+  },
+  "bandwidth": {
+   "retuned_speedup": 1.7137769919304708,
+   "fixed_speedup": 1.305724422199292,
+   "new_config": {
+    "tp": 2,
+    "batch": 64,
+    "wq": "fp8"
+   }
+  },
+  "capacity": {
+   "retuned_speedup": 1.0,
+   "fixed_speedup": 1.0,
+   "new_config": {
+    "tp": 4,
+    "batch": 64,
+    "wq": "fp8"
+   }
+  },
+  "interconnect": {
+   "retuned_speedup": 1.2068571478035168,
+   "fixed_speedup": 1.0682718850411101,
+   "new_config": {
+    "tp": 8,
+    "batch": 256,
+    "wq": "fp8"
+   }
+  },
+  "sram": {
+   "retuned_speedup": 1.0005933497229766,
+   "fixed_speedup": 1.0005933497229766,
+   "new_config": {
+    "tp": 4,
+    "batch": 64,
+    "wq": "fp8"
+   }
+  }
+ },
+ "moe-serve": {
+  "baseline_config": {
+   "tp": 4,
+   "batch": 256,
+   "wq": "fp8"
+  },
+  "baseline_throughput": 3840.281089005706,
+  "compute": {
+   "retuned_speedup": 1.140073882973059,
+   "fixed_speedup": 1.140073882973059,
+   "new_config": {
+    "tp": 4,
+    "batch": 256,
+    "wq": "fp8"
+   }
+  },
+  "bandwidth": {
+   "retuned_speedup": 1.369301596270383,
+   "fixed_speedup": 1.369301596270383,
+   "new_config": {
+    "tp": 4,
+    "batch": 256,
+    "wq": "fp8"
+   }
+  },
+  "capacity": {
+   "retuned_speedup": 1.2027353283344495,
+   "fixed_speedup": 1.0,
+   "new_config": {
+    "tp": 2,
+    "batch": 256,
+    "wq": "fp8"
+   }
+  },
+  "interconnect": {
+   "retuned_speedup": 1.0719420811323082,
+   "fixed_speedup": 1.0719420811323082,
+   "new_config": {
+    "tp": 4,
+    "batch": 256,
+    "wq": "fp8"
+   }
+  },
+  "sram": {
+   "retuned_speedup": 1.000788614940236,
+   "fixed_speedup": 1.000788614940236,
+   "new_config": {
+    "tp": 4,
+    "batch": 256,
+    "wq": "fp8"
+   }
+  }
+ },
+ "llm-train": {
+  "baseline_config": {
+   "tp": 8,
+   "pp": 2,
+   "dp": 64,
+   "mbs": 1,
+   "recompute": "none"
+  },
+  "baseline_throughput": 1073.7535292200082,
+  "compute": {
+   "retuned_speedup": 1.497366206589022,
+   "fixed_speedup": 1.497366206589022,
+   "new_config": {
+    "tp": 8,
+    "pp": 2,
+    "dp": 64,
+    "mbs": 1,
+    "recompute": "none"
+   }
+  },
+  "bandwidth": {
+   "retuned_speedup": 1.0721812851307186,
+   "fixed_speedup": 1.0721812851307186,
+   "new_config": {
+    "tp": 8,
+    "pp": 2,
+    "dp": 64,
+    "mbs": 1,
+    "recompute": "none"
+   }
+  },
+  "capacity": {
+   "retuned_speedup": 1.1324729340896238,
+   "fixed_speedup": 1.0,
+   "new_config": {
+    "tp": 4,
+    "pp": 2,
+    "dp": 128,
+    "mbs": 1,
+    "recompute": "none"
+   }
+  },
+  "interconnect": {
+   "retuned_speedup": 1.1025894807423686,
+   "fixed_speedup": 1.1025894807423686,
+   "new_config": {
+    "tp": 8,
+    "pp": 2,
+    "dp": 64,
+    "mbs": 1,
+    "recompute": "none"
+   }
+  },
+  "sram": {
+   "retuned_speedup": 1.0,
+   "fixed_speedup": 1.0,
+   "new_config": {
+    "tp": 8,
+    "pp": 2,
+    "dp": 64,
+    "mbs": 1,
+    "recompute": "none"
+   }
+  }
+ },
+ "dlrm-infer": {
+  "baseline_config": {
+   "batch": 65536,
+   "n_dev": 1,
+   "emb_dtype": "int8"
+  },
+  "baseline_throughput": 22212725.721351992,
+  "compute": {
+   "retuned_speedup": 1.8177488181089885,
+   "fixed_speedup": 1.8177488181089885,
+   "new_config": {
+    "batch": 65536,
+    "n_dev": 1,
+    "emb_dtype": "int8"
+   }
+  },
+  "bandwidth": {
+   "retuned_speedup": 1.0020082884294832,
+   "fixed_speedup": 1.0020082884294832,
+   "new_config": {
+    "batch": 65536,
+    "n_dev": 1,
+    "emb_dtype": "int8"
+   }
+  },
+  "capacity": {
+   "retuned_speedup": 1.0,
+   "fixed_speedup": 1.0,
+   "new_config": {
+    "batch": 65536,
+    "n_dev": 1,
+    "emb_dtype": "int8"
+   }
+  },
+  "interconnect": {
+   "retuned_speedup": 1.0,
+   "fixed_speedup": 1.0,
+   "new_config": {
+    "batch": 65536,
+    "n_dev": 1,
+    "emb_dtype": "int8"
+   }
+  },
+  "sram": {
+   "retuned_speedup": 1.0122647578315194,
+   "fixed_speedup": 1.0122647578315194,
+   "new_config": {
+    "batch": 65536,
+    "n_dev": 1,
+    "emb_dtype": "int8"
+   }
+  }
+ }
+}

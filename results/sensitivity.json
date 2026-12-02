@@ -1,0 +1,4276 @@
+{
+ "n": 120,
+ "nominal_design": {
+  "tflops": 1600.0,
+  "sram_mb": 128.0,
+  "hbm_stacks": 8.0,
+  "link_gbps": 450.0
+ },
+ "nominal_gain": 1.4183388687500735,
+ "most_common_designs": [
+  {
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "share": 0.525
+  },
+  {
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 64.0,
+    "hbm_stacks": 4.0,
+    "link_gbps": 1800.0
+   },
+   "share": 0.08333333333333333
+  },
+  {
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 64.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "share": 0.08333333333333333
+  },
+  {
+   "design": {
+    "tflops": 1800.0,
+    "sram_mb": 64.0,
+    "hbm_stacks": 4.0,
+    "link_gbps": 900.0
+   },
+   "share": 0.06666666666666667
+  },
+  {
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 32.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 900.0
+   },
+   "share": 0.06666666666666667
+  }
+ ],
+ "share_beats_reference": 1.0,
+ "gain_p10_p50_p90": [
+  1.3463648166574733,
+  1.4167216392474093,
+  1.5066119405607434
+ ],
+ "share_max_hbm": 0.7833333333333333,
+ "share_qse_design_differs": 0.8666666666666667,
+ "qse_regret_p50_p90": [
+  0.034020791339938405,
+  0.05566006121042391
+ ],
+ "tflops_p10_p50_p90": [
+  1600.0,
+  1600.0,
+  1600.0
+ ],
+ "samples": [
+  {
+   "sample": 0,
+   "params": {
+    "sram_mm2_per_mb": 0.6086163387762815,
+    "hbm_phy_mm2": 12.465882943710401,
+    "link_mm2_per_gbps": 0.1053115404993441,
+    "uncore_mm2": 69.15737012130751,
+    "hbm_pj_per_bit": 3.1972807453880465,
+    "link_pj_per_bit": 6.5141433251221805,
+    "sram_pj_per_bit": 0.26464936180310156,
+    "static_w_per_mm2": 0.05839849858479082,
+    "wafer_usd": 19375.91060145348,
+    "d0_per_cm2": 0.08786870649104227,
+    "hbm_usd_per_stack": 578.6130358786874,
+    "package_usd_per_mm2": 1.4790357010473383,
+    "system_usd": 12072.643468692459,
+    "usd_per_kwh": 0.09664228941298697,
+    "pue": 1.2905747187268586,
+    "lifetime_years": 4.574515306557551
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.38784037967744,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.056283715917062827
+  },
+  {
+   "sample": 1,
+   "params": {
+    "sram_mm2_per_mb": 0.8182799175811181,
+    "hbm_phy_mm2": 10.117720975341097,
+    "link_mm2_per_gbps": 0.0838414621366627,
+    "uncore_mm2": 60.957111146370515,
+    "hbm_pj_per_bit": 3.5993713108262444,
+    "link_pj_per_bit": 4.5780055930952095,
+    "sram_pj_per_bit": 0.19221018614155772,
+    "static_w_per_mm2": 0.05056524316558112,
+    "wafer_usd": 16668.255548767833,
+    "d0_per_cm2": 0.09246351708541412,
+    "hbm_usd_per_stack": 247.88962111578812,
+    "package_usd_per_mm2": 1.0753392832768098,
+    "system_usd": 9142.282546471746,
+    "usd_per_kwh": 0.06501748205517521,
+    "pue": 1.1738179272672737,
+    "lifetime_years": 4.689812806071549
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.4271811827001426,
+   "qse_design": {
+    "tflops": 1400.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 1800.0
+   },
+   "qse_regret": 0.036610922705265336
+  },
+  {
+   "sample": 2,
+   "params": {
+    "sram_mm2_per_mb": 1.2007600352606238,
+    "hbm_phy_mm2": 12.182258152449547,
+    "link_mm2_per_gbps": 0.09090693343568276,
+    "uncore_mm2": 114.54114831198763,
+    "hbm_pj_per_bit": 3.6943113760414263,
+    "link_pj_per_bit": 4.5863231357393,
+    "sram_pj_per_bit": 0.2630123924810431,
+    "static_w_per_mm2": 0.06612829846973552,
+    "wafer_usd": 20000.263140254134,
+    "d0_per_cm2": 0.08891405976502155,
+    "hbm_usd_per_stack": 266.576900009558,
+    "package_usd_per_mm2": 1.1931294227618967,
+    "system_usd": 6857.639441193191,
+    "usd_per_kwh": 0.0769938599117168,
+    "pue": 1.3168056782176973,
+    "lifetime_years": 3.303922834720442
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.3789483498390838,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.04334198676243317
+  },
+  {
+   "sample": 3,
+   "params": {
+    "sram_mm2_per_mb": 1.1165044664424988,
+    "hbm_phy_mm2": 11.700376625616823,
+    "link_mm2_per_gbps": 0.12680082960547492,
+    "uncore_mm2": 69.25696520365078,
+    "hbm_pj_per_bit": 3.3452669807845754,
+    "link_pj_per_bit": 4.874198652810885,
+    "sram_pj_per_bit": 0.1488908419010485,
+    "static_w_per_mm2": 0.0903349133269682,
+    "wafer_usd": 18329.964894166682,
+    "d0_per_cm2": 0.09613483829538756,
+    "hbm_usd_per_stack": 200.39640989788214,
+    "package_usd_per_mm2": 1.307325266244155,
+    "system_usd": 10272.36551008186,
+    "usd_per_kwh": 0.06654661303083051,
+    "pue": 1.2845053388652927,
+    "lifetime_years": 3.1466766556015093
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.4566750964498703,
+   "qse_design": {
+    "tflops": 1400.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 1800.0
+   },
+   "qse_regret": 0.02469641862881522
+  },
+  {
+   "sample": 4,
+   "params": {
+    "sram_mm2_per_mb": 1.3509010728335402,
+    "hbm_phy_mm2": 15.886574408879108,
+    "link_mm2_per_gbps": 0.06439655685953985,
+    "uncore_mm2": 68.41849877901446,
+    "hbm_pj_per_bit": 4.146783342957053,
+    "link_pj_per_bit": 4.082976432342445,
+    "sram_pj_per_bit": 0.16927556757680115,
+    "static_w_per_mm2": 0.07200372543457736,
+    "wafer_usd": 21182.05812433331,
+    "d0_per_cm2": 0.14532597904296643,
+    "hbm_usd_per_stack": 530.7650727246447,
+    "package_usd_per_mm2": 1.1031900681973459,
+    "system_usd": 6244.026759749769,
+    "usd_per_kwh": 0.11456544728433812,
+    "pue": 1.1080923065599049,
+    "lifetime_years": 3.4927518018992614
+   },
+   "design": {
+    "tflops": 1800.0,
+    "sram_mb": 64.0,
+    "hbm_stacks": 4.0,
+    "link_gbps": 900.0
+   },
+   "gain": 1.3667706110932591,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 64.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.008664379779689257
+  },
+  {
+   "sample": 5,
+   "params": {
+    "sram_mm2_per_mb": 0.6812927815404958,
+    "hbm_phy_mm2": 12.744704178088169,
+    "link_mm2_per_gbps": 0.10789045853812015,
+    "uncore_mm2": 54.23595288647647,
+    "hbm_pj_per_bit": 2.5223806060063563,
+    "link_pj_per_bit": 5.426763149604169,
+    "sram_pj_per_bit": 0.15318519273193557,
+    "static_w_per_mm2": 0.0846490809841565,
+    "wafer_usd": 18153.852186567405,
+    "d0_per_cm2": 0.13798566365387663,
+    "hbm_usd_per_stack": 548.5505525082606,
+    "package_usd_per_mm2": 0.7216770833837352,
+    "system_usd": 18457.942419086776,
+    "usd_per_kwh": 0.09964890322786174,
+    "pue": 1.341122998066705,
+    "lifetime_years": 4.201983108422327
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 32.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 900.0
+   },
+   "gain": 1.473689379907569,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.017253843295189863
+  },
+  {
+   "sample": 6,
+   "params": {
+    "sram_mm2_per_mb": 0.9109760228720746,
+    "hbm_phy_mm2": 15.108235789497831,
+    "link_mm2_per_gbps": 0.0794547056255182,
+    "uncore_mm2": 84.49610346472404,
+    "hbm_pj_per_bit": 4.395938359542617,
+    "link_pj_per_bit": 3.4239342746120367,
+    "sram_pj_per_bit": 0.1804724782115549,
+    "static_w_per_mm2": 0.07114294191990675,
+    "wafer_usd": 21055.329509150466,
+    "d0_per_cm2": 0.07370739020919237,
+    "hbm_usd_per_stack": 389.5417711220352,
+    "package_usd_per_mm2": 1.3907208745684654,
+    "system_usd": 11947.39198767619,
+    "usd_per_kwh": 0.06624394814446932,
+    "pue": 1.3481166690843236,
+    "lifetime_years": 3.5656609110830395
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "gain": 1.3962532211004421,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.0
+  },
+  {
+   "sample": 7,
+   "params": {
+    "sram_mm2_per_mb": 1.0422450338192866,
+    "hbm_phy_mm2": 8.74430911290968,
+    "link_mm2_per_gbps": 0.08405295422577741,
+    "uncore_mm2": 51.452904969402304,
+    "hbm_pj_per_bit": 2.649715533153035,
+    "link_pj_per_bit": 5.169347959081986,
+    "sram_pj_per_bit": 0.10866558209334268,
+    "static_w_per_mm2": 0.07855799774727186,
+    "wafer_usd": 19472.639074523646,
+    "d0_per_cm2": 0.13701391947054992,
+    "hbm_usd_per_stack": 295.4181352526648,
+    "package_usd_per_mm2": 0.8201598889856953,
+    "system_usd": 7723.536442360197,
+    "usd_per_kwh": 0.05543419740087321,
+    "pue": 1.3512090290329195,
+    "lifetime_years": 4.559955439793434
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 32.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 900.0
+   },
+   "gain": 1.412344678098071,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.0084121760862228
+  },
+  {
+   "sample": 8,
+   "params": {
+    "sram_mm2_per_mb": 0.8407186410685873,
+    "hbm_phy_mm2": 11.780243024675295,
+    "link_mm2_per_gbps": 0.19024801301218208,
+    "uncore_mm2": 92.19458411990522,
+    "hbm_pj_per_bit": 4.190036993835576,
+    "link_pj_per_bit": 7.178269218040612,
+    "sram_pj_per_bit": 0.10640462976887088,
+    "static_w_per_mm2": 0.08834265531134104,
+    "wafer_usd": 20316.880720340432,
+    "d0_per_cm2": 0.13300555313491144,
+    "hbm_usd_per_stack": 291.7812541923112,
+    "package_usd_per_mm2": 1.1791152544885364,
+    "system_usd": 11557.27448342401,
+    "usd_per_kwh": 0.07155066447565044,
+    "pue": 1.1352450361367452,
+    "lifetime_years": 3.5928956857426675
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.4679597644072209,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.025236593279053032
+  },
+  {
+   "sample": 9,
+   "params": {
+    "sram_mm2_per_mb": 1.4410168405641182,
+    "hbm_phy_mm2": 9.295442221764484,
+    "link_mm2_per_gbps": 0.06879710159281162,
+    "uncore_mm2": 68.9867769035847,
+    "hbm_pj_per_bit": 2.681255843841517,
+    "link_pj_per_bit": 3.898877992007586,
+    "sram_pj_per_bit": 0.2679269461799596,
+    "static_w_per_mm2": 0.06609590225122314,
+    "wafer_usd": 18447.548581881518,
+    "d0_per_cm2": 0.08396937934390179,
+    "hbm_usd_per_stack": 416.6174105981182,
+    "package_usd_per_mm2": 0.6800312646717439,
+    "system_usd": 14944.542855770855,
+    "usd_per_kwh": 0.07240671510887005,
+    "pue": 1.1644785077818625,
+    "lifetime_years": 4.419142160907647
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 64.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 900.0
+   },
+   "gain": 1.5248897022551564,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 64.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.0
+  },
+  {
+   "sample": 10,
+   "params": {
+    "sram_mm2_per_mb": 0.9192422663917399,
+    "hbm_phy_mm2": 10.838889219846283,
+    "link_mm2_per_gbps": 0.0801621751905047,
+    "uncore_mm2": 99.09553822390588,
+    "hbm_pj_per_bit": 3.220340305882876,
+    "link_pj_per_bit": 3.129511426427415,
+    "sram_pj_per_bit": 0.28657752841351253,
+    "static_w_per_mm2": 0.05135149205530823,
+    "wafer_usd": 13109.369968711098,
+    "d0_per_cm2": 0.09983408206406583,
+    "hbm_usd_per_stack": 251.3055073173892,
+    "package_usd_per_mm2": 0.8335051690487317,
+    "system_usd": 10981.921347606802,
+    "usd_per_kwh": 0.11565176960650561,
+    "pue": 1.4706611044186044,
+    "lifetime_years": 3.11540838577297
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.4419462898694917,
+   "qse_design": {
+    "tflops": 1400.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 1800.0
+   },
+   "qse_regret": 0.036103256792554106
+  },
+  {
+   "sample": 11,
+   "params": {
+    "sram_mm2_per_mb": 1.27674476757002,
+    "hbm_phy_mm2": 8.986900661753975,
+    "link_mm2_per_gbps": 0.15937942388736073,
+    "uncore_mm2": 64.81037704081726,
+    "hbm_pj_per_bit": 4.111778223537898,
+    "link_pj_per_bit": 6.071621428260018,
+    "sram_pj_per_bit": 0.24622548688712512,
+    "static_w_per_mm2": 0.11787854448944772,
+    "wafer_usd": 14689.032165492863,
+    "d0_per_cm2": 0.11299621057832657,
+    "hbm_usd_per_stack": 450.554191253841,
+    "package_usd_per_mm2": 0.6487402716957026,
+    "system_usd": 12534.658363397359,
+    "usd_per_kwh": 0.06625426152178751,
+    "pue": 1.1564912065449313,
+    "lifetime_years": 3.9721060290211114
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.4593445836789711,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.04545476088601874
+  },
+  {
+   "sample": 12,
+   "params": {
+    "sram_mm2_per_mb": 0.8305092726278557,
+    "hbm_phy_mm2": 11.934612608876542,
+    "link_mm2_per_gbps": 0.12995599376992129,
+    "uncore_mm2": 77.36945030893554,
+    "hbm_pj_per_bit": 4.681850289116891,
+    "link_pj_per_bit": 3.5719645515117535,
+    "sram_pj_per_bit": 0.11718321888196886,
+    "static_w_per_mm2": 0.06829823441819852,
+    "wafer_usd": 21184.699136654934,
+    "d0_per_cm2": 0.11506363633800348,
+    "hbm_usd_per_stack": 250.9103890187378,
+    "package_usd_per_mm2": 1.2452605183282577,
+    "system_usd": 14570.739260810555,
+    "usd_per_kwh": 0.0981351223756417,
+    "pue": 1.1270661427012756,
+    "lifetime_years": 3.3433670623422898
+   },
+   "design": {
+    "tflops": 1400.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 1800.0
+   },
+   "gain": 1.4279273479747185,
+   "qse_design": {
+    "tflops": 1400.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 1800.0
+   },
+   "qse_regret": 0.0
+  },
+  {
+   "sample": 13,
+   "params": {
+    "sram_mm2_per_mb": 1.3371410812888778,
+    "hbm_phy_mm2": 14.717207603763047,
+    "link_mm2_per_gbps": 0.07684946061455947,
+    "uncore_mm2": 81.0231694871051,
+    "hbm_pj_per_bit": 2.9992698983938744,
+    "link_pj_per_bit": 4.5127944346372635,
+    "sram_pj_per_bit": 0.08224565855800321,
+    "static_w_per_mm2": 0.06398798197722289,
+    "wafer_usd": 14637.373515104218,
+    "d0_per_cm2": 0.14103405728799884,
+    "hbm_usd_per_stack": 381.5602135342767,
+    "package_usd_per_mm2": 0.7141142937906496,
+    "system_usd": 9044.603004909593,
+    "usd_per_kwh": 0.07698212137332949,
+    "pue": 1.3404301384919992,
+    "lifetime_years": 3.9377137708586094
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.4029428717495405,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.053931767995886615
+  },
+  {
+   "sample": 14,
+   "params": {
+    "sram_mm2_per_mb": 0.7940257251458788,
+    "hbm_phy_mm2": 9.923114577548654,
+    "link_mm2_per_gbps": 0.11989643558027958,
+    "uncore_mm2": 117.48767404135943,
+    "hbm_pj_per_bit": 3.6678002194968062,
+    "link_pj_per_bit": 7.160785988989754,
+    "sram_pj_per_bit": 0.08163132434364803,
+    "static_w_per_mm2": 0.059729643143777045,
+    "wafer_usd": 22637.76864076068,
+    "d0_per_cm2": 0.10804127666002415,
+    "hbm_usd_per_stack": 341.7073480152325,
+    "package_usd_per_mm2": 0.861490208438751,
+    "system_usd": 7529.006583186365,
+    "usd_per_kwh": 0.09058759383598802,
+    "pue": 1.2321304074911876,
+    "lifetime_years": 3.7469468295185653
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.3858665072474947,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.048254877654580364
+  },
+  {
+   "sample": 15,
+   "params": {
+    "sram_mm2_per_mb": 1.1738722447371772,
+    "hbm_phy_mm2": 15.414145108397351,
+    "link_mm2_per_gbps": 0.19847842232484816,
+    "uncore_mm2": 76.4434411251352,
+    "hbm_pj_per_bit": 2.751268898208166,
+    "link_pj_per_bit": 3.0742411398904634,
+    "sram_pj_per_bit": 0.1538290658646295,
+    "static_w_per_mm2": 0.05345656277704311,
+    "wafer_usd": 13082.878910462061,
+    "d0_per_cm2": 0.0837198001385467,
+    "hbm_usd_per_stack": 594.7452569099343,
+    "package_usd_per_mm2": 0.7034861366502687,
+    "system_usd": 5824.734668710837,
+    "usd_per_kwh": 0.11148450758071307,
+    "pue": 1.3340883513659334,
+    "lifetime_years": 4.377914749658953
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 64.0,
+    "hbm_stacks": 4.0,
+    "link_gbps": 1800.0
+   },
+   "gain": 1.3524907581240415,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 64.0,
+    "hbm_stacks": 4.0,
+    "link_gbps": 1800.0
+   },
+   "qse_regret": 0.0
+  },
+  {
+   "sample": 16,
+   "params": {
+    "sram_mm2_per_mb": 0.7382796126722382,
+    "hbm_phy_mm2": 15.282752613868514,
+    "link_mm2_per_gbps": 0.19432716991521531,
+    "uncore_mm2": 81.52693965416051,
+    "hbm_pj_per_bit": 4.954599252984696,
+    "link_pj_per_bit": 4.9269009799181,
+    "sram_pj_per_bit": 0.1430588269642327,
+    "static_w_per_mm2": 0.09944909636770037,
+    "wafer_usd": 19254.880868275188,
+    "d0_per_cm2": 0.08155906311119636,
+    "hbm_usd_per_stack": 352.1425249453157,
+    "package_usd_per_mm2": 0.6097649619078601,
+    "system_usd": 16833.319518256172,
+    "usd_per_kwh": 0.08039222121920284,
+    "pue": 1.1158710540647445,
+    "lifetime_years": 4.843528950374693
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "gain": 1.4422620695553976,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.0
+  },
+  {
+   "sample": 17,
+   "params": {
+    "sram_mm2_per_mb": 1.499071632260024,
+    "hbm_phy_mm2": 13.336474409709437,
+    "link_mm2_per_gbps": 0.10085121082000009,
+    "uncore_mm2": 83.91396917414387,
+    "hbm_pj_per_bit": 2.517793558609199,
+    "link_pj_per_bit": 3.336700875981256,
+    "sram_pj_per_bit": 0.12390647846318463,
+    "static_w_per_mm2": 0.07167026050993276,
+    "wafer_usd": 20900.013202641338,
+    "d0_per_cm2": 0.07972755363010807,
+    "hbm_usd_per_stack": 227.20926303025988,
+    "package_usd_per_mm2": 1.1891840562669438,
+    "system_usd": 17124.528190779525,
+    "usd_per_kwh": 0.10800139936122716,
+    "pue": 1.3846108784030948,
+    "lifetime_years": 4.958204445543819
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 900.0
+   },
+   "gain": 1.520440812328311,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.0
+  },
+  {
+   "sample": 18,
+   "params": {
+    "sram_mm2_per_mb": 0.8873015604942395,
+    "hbm_phy_mm2": 13.684480603986723,
+    "link_mm2_per_gbps": 0.09914811545780007,
+    "uncore_mm2": 68.12111968379865,
+    "hbm_pj_per_bit": 4.700291354203242,
+    "link_pj_per_bit": 4.577084930439877,
+    "sram_pj_per_bit": 0.21457923994678688,
+    "static_w_per_mm2": 0.0772580229414012,
+    "wafer_usd": 13030.170511213617,
+    "d0_per_cm2": 0.07710688549929526,
+    "hbm_usd_per_stack": 350.2840191217711,
+    "package_usd_per_mm2": 1.201157361853459,
+    "system_usd": 13995.552328189999,
+    "usd_per_kwh": 0.06708197019508566,
+    "pue": 1.1031468968463258,
+    "lifetime_years": 3.9395417828678427
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "gain": 1.4268925482169725,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.0
+  },
+  {
+   "sample": 19,
+   "params": {
+    "sram_mm2_per_mb": 0.6157670492563853,
+    "hbm_phy_mm2": 9.987474866619367,
+    "link_mm2_per_gbps": 0.11866850319450559,
+    "uncore_mm2": 70.46108157195133,
+    "hbm_pj_per_bit": 3.4364756366683316,
+    "link_pj_per_bit": 3.152210338546278,
+    "sram_pj_per_bit": 0.10189351812362844,
+    "static_w_per_mm2": 0.1044884218026123,
+    "wafer_usd": 17472.213844745333,
+    "d0_per_cm2": 0.13742508009684776,
+    "hbm_usd_per_stack": 512.9399497028114,
+    "package_usd_per_mm2": 0.725162971728802,
+    "system_usd": 8700.64148954798,
+    "usd_per_kwh": 0.0792276591802476,
+    "pue": 1.1337775069235947,
+    "lifetime_years": 3.133699962979481
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.3948697858555317,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.06536446755942382
+  },
+  {
+   "sample": 20,
+   "params": {
+    "sram_mm2_per_mb": 1.260262828491282,
+    "hbm_phy_mm2": 14.189124013795986,
+    "link_mm2_per_gbps": 0.09518425424654008,
+    "uncore_mm2": 92.81569985906124,
+    "hbm_pj_per_bit": 3.579755874992891,
+    "link_pj_per_bit": 6.245946741237531,
+    "sram_pj_per_bit": 0.12134338097735695,
+    "static_w_per_mm2": 0.07571883180452788,
+    "wafer_usd": 23111.00870274732,
+    "d0_per_cm2": 0.13043726672953454,
+    "hbm_usd_per_stack": 281.1384793508055,
+    "package_usd_per_mm2": 1.4248139542695661,
+    "system_usd": 8690.058974172303,
+    "usd_per_kwh": 0.09086958203798437,
+    "pue": 1.3716147339059432,
+    "lifetime_years": 3.6832785411408846
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 64.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.3867750276451467,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 64.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.040257517311968805
+  },
+  {
+   "sample": 21,
+   "params": {
+    "sram_mm2_per_mb": 1.2404922041723374,
+    "hbm_phy_mm2": 11.045231234659267,
+    "link_mm2_per_gbps": 0.19075457094400905,
+    "uncore_mm2": 113.53074021078238,
+    "hbm_pj_per_bit": 4.666023301735778,
+    "link_pj_per_bit": 7.312256664426253,
+    "sram_pj_per_bit": 0.09716263903626242,
+    "static_w_per_mm2": 0.08820108304032187,
+    "wafer_usd": 20673.690001196876,
+    "d0_per_cm2": 0.1047402820068592,
+    "hbm_usd_per_stack": 357.71123143881437,
+    "package_usd_per_mm2": 0.7310625200011324,
+    "system_usd": 6248.461897149963,
+    "usd_per_kwh": 0.0992490778022264,
+    "pue": 1.152243701897056,
+    "lifetime_years": 4.35181918339799
+   },
+   "design": {
+    "tflops": 1800.0,
+    "sram_mb": 64.0,
+    "hbm_stacks": 4.0,
+    "link_gbps": 900.0
+   },
+   "gain": 1.3573560784934933,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.023143424310109184
+  },
+  {
+   "sample": 22,
+   "params": {
+    "sram_mm2_per_mb": 0.5441780473962832,
+    "hbm_phy_mm2": 10.646092569709737,
+    "link_mm2_per_gbps": 0.06175985465538986,
+    "uncore_mm2": 89.13558472040184,
+    "hbm_pj_per_bit": 3.062784732485388,
+    "link_pj_per_bit": 4.74620908943503,
+    "sram_pj_per_bit": 0.11682088953682185,
+    "static_w_per_mm2": 0.07853680722409516,
+    "wafer_usd": 19445.177574835816,
+    "d0_per_cm2": 0.07949599142018651,
+    "hbm_usd_per_stack": 469.652457755667,
+    "package_usd_per_mm2": 1.292642197068343,
+    "system_usd": 18459.087835845978,
+    "usd_per_kwh": 0.06977737288511938,
+    "pue": 1.4421227265167624,
+    "lifetime_years": 3.1470617478055045
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.4920811075302531,
+   "qse_design": {
+    "tflops": 1400.0,
+    "sram_mb": 256.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 1800.0
+   },
+   "qse_regret": 0.038559805074150466
+  },
+  {
+   "sample": 23,
+   "params": {
+    "sram_mm2_per_mb": 1.489991633392667,
+    "hbm_phy_mm2": 9.267675143743373,
+    "link_mm2_per_gbps": 0.09410853699070662,
+    "uncore_mm2": 54.265157641134245,
+    "hbm_pj_per_bit": 4.4600807458022995,
+    "link_pj_per_bit": 4.831850733510968,
+    "sram_pj_per_bit": 0.28545556086646984,
+    "static_w_per_mm2": 0.056748517573936966,
+    "wafer_usd": 23091.771325724032,
+    "d0_per_cm2": 0.09206729157484415,
+    "hbm_usd_per_stack": 259.2801702218025,
+    "package_usd_per_mm2": 1.1430498414087855,
+    "system_usd": 5213.690827455527,
+    "usd_per_kwh": 0.07920625887841105,
+    "pue": 1.2740504587926695,
+    "lifetime_years": 3.075261546073833
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 32.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.3161040912789483,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 64.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.07199309872042203
+  },
+  {
+   "sample": 24,
+   "params": {
+    "sram_mm2_per_mb": 0.8056150599913646,
+    "hbm_phy_mm2": 9.882795463985929,
+    "link_mm2_per_gbps": 0.08094016936010498,
+    "uncore_mm2": 112.8958936760686,
+    "hbm_pj_per_bit": 3.7848206566713136,
+    "link_pj_per_bit": 3.489695479066637,
+    "sram_pj_per_bit": 0.21762421307108945,
+    "static_w_per_mm2": 0.06910085396244037,
+    "wafer_usd": 18623.879055325666,
+    "d0_per_cm2": 0.09350911073455455,
+    "hbm_usd_per_stack": 403.36089715560337,
+    "package_usd_per_mm2": 1.1712109006122702,
+    "system_usd": 7407.550864161135,
+    "usd_per_kwh": 0.10350169919060316,
+    "pue": 1.3324594940780792,
+    "lifetime_years": 4.086950103843043
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.342475562982442,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.057435795049805005
+  },
+  {
+   "sample": 25,
+   "params": {
+    "sram_mm2_per_mb": 0.6353093795755794,
+    "hbm_phy_mm2": 9.539823309499251,
+    "link_mm2_per_gbps": 0.09657962336729302,
+    "uncore_mm2": 51.50492806818795,
+    "hbm_pj_per_bit": 2.5966638059915326,
+    "link_pj_per_bit": 5.746495823384033,
+    "sram_pj_per_bit": 0.12155101120003485,
+    "static_w_per_mm2": 0.09393232042261708,
+    "wafer_usd": 12677.476970285754,
+    "d0_per_cm2": 0.1230485399688019,
+    "hbm_usd_per_stack": 253.0575317988939,
+    "package_usd_per_mm2": 1.4078391046590857,
+    "system_usd": 17569.394655884826,
+    "usd_per_kwh": 0.09142283242280412,
+    "pue": 1.2430898989261308,
+    "lifetime_years": 3.0395634153006235
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.5101644695001262,
+   "qse_design": {
+    "tflops": 1400.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 1800.0
+   },
+   "qse_regret": 0.033936123269583174
+  },
+  {
+   "sample": 26,
+   "params": {
+    "sram_mm2_per_mb": 1.1537541504573439,
+    "hbm_phy_mm2": 11.817210125963175,
+    "link_mm2_per_gbps": 0.06624904095066508,
+    "uncore_mm2": 82.40825136335403,
+    "hbm_pj_per_bit": 2.51068975132737,
+    "link_pj_per_bit": 4.670824786135119,
+    "sram_pj_per_bit": 0.1799361804704725,
+    "static_w_per_mm2": 0.10096011507488871,
+    "wafer_usd": 14853.00836430137,
+    "d0_per_cm2": 0.08354174305633019,
+    "hbm_usd_per_stack": 287.7410526329122,
+    "package_usd_per_mm2": 0.6358670472809479,
+    "system_usd": 18188.151591283677,
+    "usd_per_kwh": 0.1080929481241881,
+    "pue": 1.3258658006505026,
+    "lifetime_years": 3.116508972119178
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 64.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 900.0
+   },
+   "gain": 1.5651679986400615,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 64.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.0
+  },
+  {
+   "sample": 27,
+   "params": {
+    "sram_mm2_per_mb": 0.5481135447781743,
+    "hbm_phy_mm2": 15.264224695815093,
+    "link_mm2_per_gbps": 0.06974464415173526,
+    "uncore_mm2": 56.80085820930275,
+    "hbm_pj_per_bit": 4.309134998350711,
+    "link_pj_per_bit": 4.032405550254102,
+    "sram_pj_per_bit": 0.137827207255103,
+    "static_w_per_mm2": 0.07159216930566302,
+    "wafer_usd": 20060.115803812954,
+    "d0_per_cm2": 0.10033138669744723,
+    "hbm_usd_per_stack": 488.14660317704636,
+    "package_usd_per_mm2": 0.9759011256052742,
+    "system_usd": 7479.010077321529,
+    "usd_per_kwh": 0.05928575082778056,
+    "pue": 1.3902467659150706,
+    "lifetime_years": 3.3559758595397713
+   },
+   "design": {
+    "tflops": 1800.0,
+    "sram_mb": 64.0,
+    "hbm_stacks": 4.0,
+    "link_gbps": 900.0
+   },
+   "gain": 1.3914274517887215,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.028059699784031222
+  },
+  {
+   "sample": 28,
+   "params": {
+    "sram_mm2_per_mb": 0.9760967417214561,
+    "hbm_phy_mm2": 12.137540286887639,
+    "link_mm2_per_gbps": 0.19134315981138114,
+    "uncore_mm2": 54.081012463367344,
+    "hbm_pj_per_bit": 2.886754693709345,
+    "link_pj_per_bit": 5.740135863258838,
+    "sram_pj_per_bit": 0.12389010980239973,
+    "static_w_per_mm2": 0.055957545654366864,
+    "wafer_usd": 23151.9637625168,
+    "d0_per_cm2": 0.12223955671206051,
+    "hbm_usd_per_stack": 255.39615684315424,
+    "package_usd_per_mm2": 0.6587306375990125,
+    "system_usd": 16075.065022974255,
+    "usd_per_kwh": 0.08235234025303112,
+    "pue": 1.4675928940772347,
+    "lifetime_years": 3.9071252365774383
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.5013507326676048,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.018771156675156053
+  },
+  {
+   "sample": 29,
+   "params": {
+    "sram_mm2_per_mb": 0.6443576339409621,
+    "hbm_phy_mm2": 8.775991364498134,
+    "link_mm2_per_gbps": 0.09923594999805323,
+    "uncore_mm2": 90.99994777935107,
+    "hbm_pj_per_bit": 2.507462779234038,
+    "link_pj_per_bit": 4.421083956227635,
+    "sram_pj_per_bit": 0.13642694205904027,
+    "static_w_per_mm2": 0.08996965349628339,
+    "wafer_usd": 13846.08738180676,
+    "d0_per_cm2": 0.13648085954167982,
+    "hbm_usd_per_stack": 285.8488495942472,
+    "package_usd_per_mm2": 1.3500367718178556,
+    "system_usd": 15748.836478109304,
+    "usd_per_kwh": 0.10849540987065923,
+    "pue": 1.1919460336489276,
+    "lifetime_years": 4.607278090289753
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 900.0
+   },
+   "gain": 1.5225817248769054,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.0
+  },
+  {
+   "sample": 30,
+   "params": {
+    "sram_mm2_per_mb": 0.644095060891078,
+    "hbm_phy_mm2": 10.551988571090286,
+    "link_mm2_per_gbps": 0.07431183366852534,
+    "uncore_mm2": 76.39096900465725,
+    "hbm_pj_per_bit": 2.6337575070516985,
+    "link_pj_per_bit": 7.668423672999832,
+    "sram_pj_per_bit": 0.08138613949305692,
+    "static_w_per_mm2": 0.07722918308885053,
+    "wafer_usd": 22198.900539094902,
+    "d0_per_cm2": 0.07743897231032101,
+    "hbm_usd_per_stack": 385.40732912430343,
+    "package_usd_per_mm2": 1.0101265877001446,
+    "system_usd": 14290.665761587936,
+    "usd_per_kwh": 0.09216872473477446,
+    "pue": 1.4207603311152006,
+    "lifetime_years": 4.498940442539849
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.4442121236203331,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.03776289553348078
+  },
+  {
+   "sample": 31,
+   "params": {
+    "sram_mm2_per_mb": 0.9485601440439291,
+    "hbm_phy_mm2": 10.196231912786326,
+    "link_mm2_per_gbps": 0.06828467596616289,
+    "uncore_mm2": 57.710570932346926,
+    "hbm_pj_per_bit": 4.572983359511365,
+    "link_pj_per_bit": 3.8962084912455515,
+    "sram_pj_per_bit": 0.2607903671661972,
+    "static_w_per_mm2": 0.06536533222788898,
+    "wafer_usd": 12515.045571462737,
+    "d0_per_cm2": 0.08731427262615393,
+    "hbm_usd_per_stack": 305.17922147657634,
+    "package_usd_per_mm2": 0.6642257905212332,
+    "system_usd": 9072.18890442788,
+    "usd_per_kwh": 0.10054416417025647,
+    "pue": 1.2506437978146916,
+    "lifetime_years": 3.8606066811411552
+   },
+   "design": {
+    "tflops": 1800.0,
+    "sram_mb": 64.0,
+    "hbm_stacks": 4.0,
+    "link_gbps": 900.0
+   },
+   "gain": 1.3833618374067012,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.047691858690340094
+  },
+  {
+   "sample": 32,
+   "params": {
+    "sram_mm2_per_mb": 1.4979792842964712,
+    "hbm_phy_mm2": 9.287688118346065,
+    "link_mm2_per_gbps": 0.11549220262985518,
+    "uncore_mm2": 118.72059055204181,
+    "hbm_pj_per_bit": 3.525071519531264,
+    "link_pj_per_bit": 5.358551228919796,
+    "sram_pj_per_bit": 0.16478457794712445,
+    "static_w_per_mm2": 0.055309107496557916,
+    "wafer_usd": 20298.115511961878,
+    "d0_per_cm2": 0.1402775681856961,
+    "hbm_usd_per_stack": 553.5021116087959,
+    "package_usd_per_mm2": 1.0667282443724333,
+    "system_usd": 8150.850860564791,
+    "usd_per_kwh": 0.09032471827051025,
+    "pue": 1.4744541154634205,
+    "lifetime_years": 4.9444668792459705
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 64.0,
+    "hbm_stacks": 4.0,
+    "link_gbps": 1800.0
+   },
+   "gain": 1.349378927178339,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 64.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.01966472468310143
+  },
+  {
+   "sample": 33,
+   "params": {
+    "sram_mm2_per_mb": 0.6822977029679228,
+    "hbm_phy_mm2": 15.302405522743308,
+    "link_mm2_per_gbps": 0.14454527315792107,
+    "uncore_mm2": 107.2635774351928,
+    "hbm_pj_per_bit": 2.807739526049693,
+    "link_pj_per_bit": 7.815770979190728,
+    "sram_pj_per_bit": 0.21658716244415768,
+    "static_w_per_mm2": 0.057847125535674775,
+    "wafer_usd": 17838.13670227479,
+    "d0_per_cm2": 0.0762105059619398,
+    "hbm_usd_per_stack": 443.3495124127913,
+    "package_usd_per_mm2": 1.0756713283541903,
+    "system_usd": 11146.372504130264,
+    "usd_per_kwh": 0.10497746553632233,
+    "pue": 1.3966066633959162,
+    "lifetime_years": 3.1438961473097438
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.4195921365146227,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.04874550569887637
+  },
+  {
+   "sample": 34,
+   "params": {
+    "sram_mm2_per_mb": 1.155055257856065,
+    "hbm_phy_mm2": 11.643603142092934,
+    "link_mm2_per_gbps": 0.0753113856300041,
+    "uncore_mm2": 67.759699155416,
+    "hbm_pj_per_bit": 3.558137290963042,
+    "link_pj_per_bit": 6.965666903235675,
+    "sram_pj_per_bit": 0.25664322767994047,
+    "static_w_per_mm2": 0.05467520179554121,
+    "wafer_usd": 16600.526157092816,
+    "d0_per_cm2": 0.1331375262063994,
+    "hbm_usd_per_stack": 387.6417399495066,
+    "package_usd_per_mm2": 1.3881086845942332,
+    "system_usd": 11443.43546372722,
+    "usd_per_kwh": 0.06078140786727427,
+    "pue": 1.2856602283988843,
+    "lifetime_years": 3.903082328178521
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.430592350307274,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.04384598160273323
+  },
+  {
+   "sample": 35,
+   "params": {
+    "sram_mm2_per_mb": 1.3352223138527515,
+    "hbm_phy_mm2": 10.237221319457703,
+    "link_mm2_per_gbps": 0.07962002837438306,
+    "uncore_mm2": 96.31506522152931,
+    "hbm_pj_per_bit": 3.343847435261121,
+    "link_pj_per_bit": 4.824357585064993,
+    "sram_pj_per_bit": 0.29085810141796975,
+    "static_w_per_mm2": 0.0902563503348699,
+    "wafer_usd": 19648.933718413427,
+    "d0_per_cm2": 0.14262929781156544,
+    "hbm_usd_per_stack": 439.32859978346903,
+    "package_usd_per_mm2": 1.530574342478168,
+    "system_usd": 12029.74457105247,
+    "usd_per_kwh": 0.08362030643048386,
+    "pue": 1.201372203906233,
+    "lifetime_years": 3.375383144194205
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.4200399405416224,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.04463177816981445
+  },
+  {
+   "sample": 36,
+   "params": {
+    "sram_mm2_per_mb": 0.896522264610889,
+    "hbm_phy_mm2": 8.334272773563859,
+    "link_mm2_per_gbps": 0.0734759933323603,
+    "uncore_mm2": 92.96082000461946,
+    "hbm_pj_per_bit": 4.002605251470752,
+    "link_pj_per_bit": 3.084569399507231,
+    "sram_pj_per_bit": 0.0992548900018338,
+    "static_w_per_mm2": 0.0858763873096336,
+    "wafer_usd": 16185.442567829527,
+    "d0_per_cm2": 0.10965836220907556,
+    "hbm_usd_per_stack": 230.37550751204864,
+    "package_usd_per_mm2": 1.3981159063732702,
+    "system_usd": 7159.200230197011,
+    "usd_per_kwh": 0.06939412649301771,
+    "pue": 1.2645097615843062,
+    "lifetime_years": 4.061062598688241
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 64.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.3777280914682324,
+   "qse_design": {
+    "tflops": 1400.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 1800.0
+   },
+   "qse_regret": 0.04667818703005633
+  },
+  {
+   "sample": 37,
+   "params": {
+    "sram_mm2_per_mb": 1.4682374186757008,
+    "hbm_phy_mm2": 9.249844928205398,
+    "link_mm2_per_gbps": 0.07295566458973715,
+    "uncore_mm2": 56.78434528184569,
+    "hbm_pj_per_bit": 4.277183619873608,
+    "link_pj_per_bit": 4.365514390807756,
+    "sram_pj_per_bit": 0.27239420317752056,
+    "static_w_per_mm2": 0.05300009043281888,
+    "wafer_usd": 17726.357950711783,
+    "d0_per_cm2": 0.12466316305712895,
+    "hbm_usd_per_stack": 349.11719114271665,
+    "package_usd_per_mm2": 0.894025037874993,
+    "system_usd": 15401.08248242129,
+    "usd_per_kwh": 0.07807950109360891,
+    "pue": 1.457141965479086,
+    "lifetime_years": 3.38887056202138
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 64.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.472691811441752,
+   "qse_design": {
+    "tflops": 1400.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 1800.0
+   },
+   "qse_regret": 0.046621585055423465
+  },
+  {
+   "sample": 38,
+   "params": {
+    "sram_mm2_per_mb": 0.9649525373828758,
+    "hbm_phy_mm2": 12.419018241233548,
+    "link_mm2_per_gbps": 0.17884248288258522,
+    "uncore_mm2": 54.25338476414108,
+    "hbm_pj_per_bit": 4.3700460778246955,
+    "link_pj_per_bit": 5.8649796827277445,
+    "sram_pj_per_bit": 0.24952076876665608,
+    "static_w_per_mm2": 0.08520496268532886,
+    "wafer_usd": 16742.690795353115,
+    "d0_per_cm2": 0.1284330149066945,
+    "hbm_usd_per_stack": 273.28792857577884,
+    "package_usd_per_mm2": 0.6335161233143084,
+    "system_usd": 14141.450934311972,
+    "usd_per_kwh": 0.10182248311814647,
+    "pue": 1.42237657440173,
+    "lifetime_years": 3.7708607325606844
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.4791561854975168,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.024265773893477505
+  },
+  {
+   "sample": 39,
+   "params": {
+    "sram_mm2_per_mb": 1.118263873780847,
+    "hbm_phy_mm2": 13.1195164014428,
+    "link_mm2_per_gbps": 0.08492342729742705,
+    "uncore_mm2": 97.73194696891305,
+    "hbm_pj_per_bit": 4.877422719977066,
+    "link_pj_per_bit": 4.2374702453629,
+    "sram_pj_per_bit": 0.11483023634015618,
+    "static_w_per_mm2": 0.08336035007189288,
+    "wafer_usd": 22855.510973625274,
+    "d0_per_cm2": 0.11128546298323623,
+    "hbm_usd_per_stack": 580.5779863011534,
+    "package_usd_per_mm2": 1.483050440691616,
+    "system_usd": 13392.632567168386,
+    "usd_per_kwh": 0.09284082616719848,
+    "pue": 1.1624553159919875,
+    "lifetime_years": 3.5709407700775153
+   },
+   "design": {
+    "tflops": 1800.0,
+    "sram_mb": 64.0,
+    "hbm_stacks": 4.0,
+    "link_gbps": 900.0
+   },
+   "gain": 1.4024003149086461,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.03965798299418366
+  },
+  {
+   "sample": 40,
+   "params": {
+    "sram_mm2_per_mb": 1.217608724827867,
+    "hbm_phy_mm2": 10.559402853410537,
+    "link_mm2_per_gbps": 0.07895820177775749,
+    "uncore_mm2": 52.84089771801964,
+    "hbm_pj_per_bit": 2.917989269147148,
+    "link_pj_per_bit": 5.283885010792731,
+    "sram_pj_per_bit": 0.2713772548815934,
+    "static_w_per_mm2": 0.0704418575614212,
+    "wafer_usd": 21421.630847175038,
+    "d0_per_cm2": 0.07721975920516501,
+    "hbm_usd_per_stack": 493.82717086567385,
+    "package_usd_per_mm2": 1.4902231768618142,
+    "system_usd": 10035.56062614669,
+    "usd_per_kwh": 0.07445272323454012,
+    "pue": 1.457853031485733,
+    "lifetime_years": 3.3702543311571103
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.377822428623594,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.056576009484274215
+  },
+  {
+   "sample": 41,
+   "params": {
+    "sram_mm2_per_mb": 1.3747410269317157,
+    "hbm_phy_mm2": 15.110717029201123,
+    "link_mm2_per_gbps": 0.1900341104772108,
+    "uncore_mm2": 109.09041904664953,
+    "hbm_pj_per_bit": 3.599166210323019,
+    "link_pj_per_bit": 5.855080415439216,
+    "sram_pj_per_bit": 0.16182538098067806,
+    "static_w_per_mm2": 0.06511748119150662,
+    "wafer_usd": 24828.8325535336,
+    "d0_per_cm2": 0.07134495851412186,
+    "hbm_usd_per_stack": 263.6569769756361,
+    "package_usd_per_mm2": 1.4918499651807948,
+    "system_usd": 18720.4757534336,
+    "usd_per_kwh": 0.06382322176562681,
+    "pue": 1.499899190372015,
+    "lifetime_years": 4.543654504851192
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.5063917671767728,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.0166118198488725
+  },
+  {
+   "sample": 42,
+   "params": {
+    "sram_mm2_per_mb": 1.1738854891619064,
+    "hbm_phy_mm2": 11.891390062018914,
+    "link_mm2_per_gbps": 0.09645125036013313,
+    "uncore_mm2": 50.40614755972082,
+    "hbm_pj_per_bit": 3.2209999501763793,
+    "link_pj_per_bit": 4.332787311745909,
+    "sram_pj_per_bit": 0.08909771352764634,
+    "static_w_per_mm2": 0.053839306839670024,
+    "wafer_usd": 14559.025751920957,
+    "d0_per_cm2": 0.10202944951232881,
+    "hbm_usd_per_stack": 468.1433594620093,
+    "package_usd_per_mm2": 1.0690433616658974,
+    "system_usd": 10584.29398471702,
+    "usd_per_kwh": 0.10042577547260463,
+    "pue": 1.4309262276599868,
+    "lifetime_years": 3.7557794188597864
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.388206606290072,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.05390263654972394
+  },
+  {
+   "sample": 43,
+   "params": {
+    "sram_mm2_per_mb": 0.9742314449883067,
+    "hbm_phy_mm2": 15.150289283389792,
+    "link_mm2_per_gbps": 0.06605145765189008,
+    "uncore_mm2": 85.20854013285324,
+    "hbm_pj_per_bit": 4.282462688217355,
+    "link_pj_per_bit": 4.561964901794952,
+    "sram_pj_per_bit": 0.2155658064853288,
+    "static_w_per_mm2": 0.10431852718114122,
+    "wafer_usd": 21029.191836058417,
+    "d0_per_cm2": 0.10538468256549946,
+    "hbm_usd_per_stack": 443.2434978649033,
+    "package_usd_per_mm2": 1.2031122702653678,
+    "system_usd": 8507.057440898843,
+    "usd_per_kwh": 0.05093964505958614,
+    "pue": 1.476787999247735,
+    "lifetime_years": 3.8095952900229504
+   },
+   "design": {
+    "tflops": 1800.0,
+    "sram_mb": 64.0,
+    "hbm_stacks": 4.0,
+    "link_gbps": 900.0
+   },
+   "gain": 1.3834040391025038,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.035540651184913674
+  },
+  {
+   "sample": 44,
+   "params": {
+    "sram_mm2_per_mb": 0.6940552229155803,
+    "hbm_phy_mm2": 9.517164070975916,
+    "link_mm2_per_gbps": 0.09705946174811006,
+    "uncore_mm2": 82.92521160145755,
+    "hbm_pj_per_bit": 3.5793177384454977,
+    "link_pj_per_bit": 4.364396640096773,
+    "sram_pj_per_bit": 0.0886608750082058,
+    "static_w_per_mm2": 0.11799538979691244,
+    "wafer_usd": 12139.185765105889,
+    "d0_per_cm2": 0.1411024194451032,
+    "hbm_usd_per_stack": 207.10757230324757,
+    "package_usd_per_mm2": 0.9850251442394247,
+    "system_usd": 14854.865787597199,
+    "usd_per_kwh": 0.08938587561895393,
+    "pue": 1.3691630728777682,
+    "lifetime_years": 3.153187394137621
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.5065245898825375,
+   "qse_design": {
+    "tflops": 1400.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 1800.0
+   },
+   "qse_regret": 0.03329435216616372
+  },
+  {
+   "sample": 45,
+   "params": {
+    "sram_mm2_per_mb": 1.291896192701255,
+    "hbm_phy_mm2": 12.551832306150889,
+    "link_mm2_per_gbps": 0.18645524336749328,
+    "uncore_mm2": 119.50188973548931,
+    "hbm_pj_per_bit": 4.2180307869941895,
+    "link_pj_per_bit": 6.608329010119776,
+    "sram_pj_per_bit": 0.28493877230283393,
+    "static_w_per_mm2": 0.09385654212479151,
+    "wafer_usd": 18800.348307433713,
+    "d0_per_cm2": 0.10459640657963643,
+    "hbm_usd_per_stack": 355.20939579408645,
+    "package_usd_per_mm2": 1.1239608485279615,
+    "system_usd": 11886.774870469751,
+    "usd_per_kwh": 0.05006195176204505,
+    "pue": 1.1521188618069629,
+    "lifetime_years": 3.711755853847744
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.4712289594201555,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.03410545941029364
+  },
+  {
+   "sample": 46,
+   "params": {
+    "sram_mm2_per_mb": 0.6857824663328682,
+    "hbm_phy_mm2": 12.768502627597249,
+    "link_mm2_per_gbps": 0.19776485411102612,
+    "uncore_mm2": 63.10228781278749,
+    "hbm_pj_per_bit": 4.3851406700039774,
+    "link_pj_per_bit": 4.318277959166756,
+    "sram_pj_per_bit": 0.20824306312605242,
+    "static_w_per_mm2": 0.054039367919980465,
+    "wafer_usd": 18969.914389720117,
+    "d0_per_cm2": 0.10408882044668236,
+    "hbm_usd_per_stack": 497.2806010731522,
+    "package_usd_per_mm2": 0.6739937662945967,
+    "system_usd": 10305.943904825286,
+    "usd_per_kwh": 0.10647094097652567,
+    "pue": 1.364503170967532,
+    "lifetime_years": 3.2567458834325427
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 64.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.3927679888001252,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.06891263245063062
+  },
+  {
+   "sample": 47,
+   "params": {
+    "sram_mm2_per_mb": 1.2768123810373577,
+    "hbm_phy_mm2": 9.389117757912402,
+    "link_mm2_per_gbps": 0.06556732514339571,
+    "uncore_mm2": 53.85712196118501,
+    "hbm_pj_per_bit": 4.3054971586446555,
+    "link_pj_per_bit": 6.840522577225299,
+    "sram_pj_per_bit": 0.25621437268312175,
+    "static_w_per_mm2": 0.09678270395365902,
+    "wafer_usd": 23129.20281528275,
+    "d0_per_cm2": 0.14194757040114886,
+    "hbm_usd_per_stack": 360.84596697907267,
+    "package_usd_per_mm2": 1.1155109183369971,
+    "system_usd": 18749.802307120328,
+    "usd_per_kwh": 0.07842850941977086,
+    "pue": 1.1852795377521959,
+    "lifetime_years": 4.8456552960254164
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.4886828160550076,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.0284989884806246
+  },
+  {
+   "sample": 48,
+   "params": {
+    "sram_mm2_per_mb": 0.5286264199804039,
+    "hbm_phy_mm2": 11.98656545295183,
+    "link_mm2_per_gbps": 0.18371481716134658,
+    "uncore_mm2": 95.93674400209885,
+    "hbm_pj_per_bit": 3.803716534286737,
+    "link_pj_per_bit": 4.834240591810543,
+    "sram_pj_per_bit": 0.114697514009349,
+    "static_w_per_mm2": 0.08187598129842368,
+    "wafer_usd": 20635.336537211166,
+    "d0_per_cm2": 0.10736333087606484,
+    "hbm_usd_per_stack": 464.1858567346903,
+    "package_usd_per_mm2": 1.5492168847457717,
+    "system_usd": 12132.158608013857,
+    "usd_per_kwh": 0.09292085837979217,
+    "pue": 1.4314958980800363,
+    "lifetime_years": 3.979613862627381
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.412679327229278,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.039820283013547675
+  },
+  {
+   "sample": 49,
+   "params": {
+    "sram_mm2_per_mb": 0.6863534286048565,
+    "hbm_phy_mm2": 13.866139434312284,
+    "link_mm2_per_gbps": 0.16197128697749585,
+    "uncore_mm2": 117.90404166842747,
+    "hbm_pj_per_bit": 2.5369948325276006,
+    "link_pj_per_bit": 4.9328805994065155,
+    "sram_pj_per_bit": 0.08674489876980358,
+    "static_w_per_mm2": 0.07720818446811656,
+    "wafer_usd": 17036.224515987666,
+    "d0_per_cm2": 0.08276377573287602,
+    "hbm_usd_per_stack": 599.4602508535801,
+    "package_usd_per_mm2": 1.2433000006200865,
+    "system_usd": 8539.147693713423,
+    "usd_per_kwh": 0.10027374153290627,
+    "pue": 1.1875128392611802,
+    "lifetime_years": 3.4693503581077128
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 900.0
+   },
+   "gain": 1.4030486790835146,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.0021910551789845467
+  },
+  {
+   "sample": 50,
+   "params": {
+    "sram_mm2_per_mb": 1.1732792193813895,
+    "hbm_phy_mm2": 12.952717121358202,
+    "link_mm2_per_gbps": 0.15435279276269448,
+    "uncore_mm2": 70.30727366617987,
+    "hbm_pj_per_bit": 2.841650253137798,
+    "link_pj_per_bit": 4.594238812634227,
+    "sram_pj_per_bit": 0.2129437561954362,
+    "static_w_per_mm2": 0.10489478181214493,
+    "wafer_usd": 23268.943698904208,
+    "d0_per_cm2": 0.1491645051493886,
+    "hbm_usd_per_stack": 282.15214802899027,
+    "package_usd_per_mm2": 1.3650053399338336,
+    "system_usd": 19958.510310536465,
+    "usd_per_kwh": 0.06386774746373704,
+    "pue": 1.1017279272402911,
+    "lifetime_years": 3.22649224709197
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 32.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 900.0
+   },
+   "gain": 1.540361785782857,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 32.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.0
+  },
+  {
+   "sample": 51,
+   "params": {
+    "sram_mm2_per_mb": 1.1749483680193173,
+    "hbm_phy_mm2": 13.966255699597175,
+    "link_mm2_per_gbps": 0.08202947672695583,
+    "uncore_mm2": 113.88083789141339,
+    "hbm_pj_per_bit": 2.945246692255713,
+    "link_pj_per_bit": 6.130067292332104,
+    "sram_pj_per_bit": 0.10209190487136974,
+    "static_w_per_mm2": 0.09702447320313969,
+    "wafer_usd": 12456.047762118733,
+    "d0_per_cm2": 0.10975873345894958,
+    "hbm_usd_per_stack": 293.44850433683007,
+    "package_usd_per_mm2": 1.1452698606519809,
+    "system_usd": 17095.145943462347,
+    "usd_per_kwh": 0.06628983041084613,
+    "pue": 1.4774081216756327,
+    "lifetime_years": 3.7789235107537107
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.5073980966645972,
+   "qse_design": {
+    "tflops": 1400.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 1800.0
+   },
+   "qse_regret": 0.03381589587180511
+  },
+  {
+   "sample": 52,
+   "params": {
+    "sram_mm2_per_mb": 0.7758286106401525,
+    "hbm_phy_mm2": 9.218461329099766,
+    "link_mm2_per_gbps": 0.06415785538451384,
+    "uncore_mm2": 52.74674706706375,
+    "hbm_pj_per_bit": 4.506705308908977,
+    "link_pj_per_bit": 3.021587229141172,
+    "sram_pj_per_bit": 0.1884667348046274,
+    "static_w_per_mm2": 0.08526264558335092,
+    "wafer_usd": 18465.77908765691,
+    "d0_per_cm2": 0.09938301419025486,
+    "hbm_usd_per_stack": 214.55265907390628,
+    "package_usd_per_mm2": 0.7246300186443573,
+    "system_usd": 13096.322456972983,
+    "usd_per_kwh": 0.10907714174416971,
+    "pue": 1.2774515969685656,
+    "lifetime_years": 3.6621282540719435
+   },
+   "design": {
+    "tflops": 1400.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 1800.0
+   },
+   "gain": 1.4342683402474716,
+   "qse_design": {
+    "tflops": 1400.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 1800.0
+   },
+   "qse_regret": 0.0
+  },
+  {
+   "sample": 53,
+   "params": {
+    "sram_mm2_per_mb": 1.2491403607347498,
+    "hbm_phy_mm2": 8.22592526812139,
+    "link_mm2_per_gbps": 0.12334848840637762,
+    "uncore_mm2": 117.01528907384115,
+    "hbm_pj_per_bit": 3.3681758536811754,
+    "link_pj_per_bit": 4.033669918812234,
+    "sram_pj_per_bit": 0.13088096735728585,
+    "static_w_per_mm2": 0.08268551698807462,
+    "wafer_usd": 22921.72228692006,
+    "d0_per_cm2": 0.12203256038107003,
+    "hbm_usd_per_stack": 291.35806938147107,
+    "package_usd_per_mm2": 0.8732182750215046,
+    "system_usd": 12058.534421855657,
+    "usd_per_kwh": 0.08664944684761741,
+    "pue": 1.1395500209163598,
+    "lifetime_years": 4.0281705408317405
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.4594826539447048,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.0290364028440786
+  },
+  {
+   "sample": 54,
+   "params": {
+    "sram_mm2_per_mb": 1.1360208368460285,
+    "hbm_phy_mm2": 8.737440308368928,
+    "link_mm2_per_gbps": 0.152700531302447,
+    "uncore_mm2": 56.945847357328354,
+    "hbm_pj_per_bit": 2.654435698989617,
+    "link_pj_per_bit": 5.1817252079391425,
+    "sram_pj_per_bit": 0.22459509164745564,
+    "static_w_per_mm2": 0.08576741282862084,
+    "wafer_usd": 18731.8042253403,
+    "d0_per_cm2": 0.07510046797789868,
+    "hbm_usd_per_stack": 377.8445779908688,
+    "package_usd_per_mm2": 0.9942028406624812,
+    "system_usd": 5100.15649207688,
+    "usd_per_kwh": 0.09776743317589896,
+    "pue": 1.1775413983782348,
+    "lifetime_years": 3.801570227463296
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 32.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 900.0
+   },
+   "gain": 1.3106836805441104,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.02875302530066004
+  },
+  {
+   "sample": 55,
+   "params": {
+    "sram_mm2_per_mb": 0.8260816879162909,
+    "hbm_phy_mm2": 12.819689381097142,
+    "link_mm2_per_gbps": 0.1694124673769904,
+    "uncore_mm2": 98.97928542092205,
+    "hbm_pj_per_bit": 2.8958898793350536,
+    "link_pj_per_bit": 3.7545903550746886,
+    "sram_pj_per_bit": 0.1409502553889805,
+    "static_w_per_mm2": 0.0688503028419472,
+    "wafer_usd": 20338.527433136518,
+    "d0_per_cm2": 0.1062740450036531,
+    "hbm_usd_per_stack": 328.0504609108,
+    "package_usd_per_mm2": 1.0854461807004925,
+    "system_usd": 8478.935728874505,
+    "usd_per_kwh": 0.10598252071790805,
+    "pue": 1.3870579154691798,
+    "lifetime_years": 4.505219535548708
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 32.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 900.0
+   },
+   "gain": 1.370201489318367,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.013786762492872695
+  },
+  {
+   "sample": 56,
+   "params": {
+    "sram_mm2_per_mb": 1.485819975981802,
+    "hbm_phy_mm2": 12.880420492529204,
+    "link_mm2_per_gbps": 0.1315534824380789,
+    "uncore_mm2": 97.79383660369889,
+    "hbm_pj_per_bit": 3.876228175739256,
+    "link_pj_per_bit": 7.6549167669931,
+    "sram_pj_per_bit": 0.13693083503674164,
+    "static_w_per_mm2": 0.06908329393706499,
+    "wafer_usd": 12779.438372396062,
+    "d0_per_cm2": 0.14360939325245797,
+    "hbm_usd_per_stack": 218.832222784173,
+    "package_usd_per_mm2": 1.465096874924474,
+    "system_usd": 8174.645471723235,
+    "usd_per_kwh": 0.11909863031820711,
+    "pue": 1.1457386914383565,
+    "lifetime_years": 3.394496227047848
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 64.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.3966414131958125,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 64.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.03170482228888494
+  },
+  {
+   "sample": 57,
+   "params": {
+    "sram_mm2_per_mb": 1.1916799846891701,
+    "hbm_phy_mm2": 10.477122622787492,
+    "link_mm2_per_gbps": 0.10202767940377495,
+    "uncore_mm2": 59.62005729266858,
+    "hbm_pj_per_bit": 2.7860368583921464,
+    "link_pj_per_bit": 6.964369598072637,
+    "sram_pj_per_bit": 0.17490394761933745,
+    "static_w_per_mm2": 0.09951746733295327,
+    "wafer_usd": 15704.816132170678,
+    "d0_per_cm2": 0.10143513995751756,
+    "hbm_usd_per_stack": 546.9989162876815,
+    "package_usd_per_mm2": 1.4579973557402408,
+    "system_usd": 11416.77315753903,
+    "usd_per_kwh": 0.09079278168753106,
+    "pue": 1.1258246852116705,
+    "lifetime_years": 3.576403259480008
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.396765098417861,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.0558974831624266
+  },
+  {
+   "sample": 58,
+   "params": {
+    "sram_mm2_per_mb": 0.9324950160949473,
+    "hbm_phy_mm2": 10.867626728378305,
+    "link_mm2_per_gbps": 0.08687775031328017,
+    "uncore_mm2": 92.51004893489456,
+    "hbm_pj_per_bit": 2.9436489021542753,
+    "link_pj_per_bit": 7.32478576566906,
+    "sram_pj_per_bit": 0.10518777513057924,
+    "static_w_per_mm2": 0.09374025299563266,
+    "wafer_usd": 17248.551073141138,
+    "d0_per_cm2": 0.12238230195923941,
+    "hbm_usd_per_stack": 312.272039644211,
+    "package_usd_per_mm2": 0.8488501748470131,
+    "system_usd": 12215.83267093148,
+    "usd_per_kwh": 0.11619528697795266,
+    "pue": 1.361865415849518,
+    "lifetime_years": 3.024780651048039
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.4506727611424635,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.03488252174553619
+  },
+  {
+   "sample": 59,
+   "params": {
+    "sram_mm2_per_mb": 0.5172727957289596,
+    "hbm_phy_mm2": 9.274744089755476,
+    "link_mm2_per_gbps": 0.09180416410522159,
+    "uncore_mm2": 57.49152682708911,
+    "hbm_pj_per_bit": 4.84139876541896,
+    "link_pj_per_bit": 3.89345127113103,
+    "sram_pj_per_bit": 0.14668037303775683,
+    "static_w_per_mm2": 0.05655384808300496,
+    "wafer_usd": 15011.754825090919,
+    "d0_per_cm2": 0.10611054354856277,
+    "hbm_usd_per_stack": 316.76196382904516,
+    "package_usd_per_mm2": 0.6546427640668004,
+    "system_usd": 14099.568529935577,
+    "usd_per_kwh": 0.11684768008297086,
+    "pue": 1.1833673146757613,
+    "lifetime_years": 3.3595239007971855
+   },
+   "design": {
+    "tflops": 1400.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 1800.0
+   },
+   "gain": 1.435979037429539,
+   "qse_design": {
+    "tflops": 1400.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 1800.0
+   },
+   "qse_regret": 0.0
+  },
+  {
+   "sample": 60,
+   "params": {
+    "sram_mm2_per_mb": 1.1463034701777028,
+    "hbm_phy_mm2": 10.960221544995658,
+    "link_mm2_per_gbps": 0.0629883504445905,
+    "uncore_mm2": 52.15228115571115,
+    "hbm_pj_per_bit": 4.935873233780491,
+    "link_pj_per_bit": 6.098784544648071,
+    "sram_pj_per_bit": 0.15808726155953112,
+    "static_w_per_mm2": 0.057425714835004284,
+    "wafer_usd": 23407.829705666747,
+    "d0_per_cm2": 0.09317021589631583,
+    "hbm_usd_per_stack": 286.80585476307004,
+    "package_usd_per_mm2": 1.3022414826354407,
+    "system_usd": 15543.83905116315,
+    "usd_per_kwh": 0.050850040334916566,
+    "pue": 1.3046817838668843,
+    "lifetime_years": 3.589185414815897
+   },
+   "design": {
+    "tflops": 1400.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 900.0
+   },
+   "gain": 1.4305972589699,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.028295584608088564
+  },
+  {
+   "sample": 61,
+   "params": {
+    "sram_mm2_per_mb": 1.4518178517605562,
+    "hbm_phy_mm2": 9.948974487744607,
+    "link_mm2_per_gbps": 0.08617080351999572,
+    "uncore_mm2": 88.98072902367431,
+    "hbm_pj_per_bit": 4.677275389198317,
+    "link_pj_per_bit": 5.631367210656525,
+    "sram_pj_per_bit": 0.16766669681322888,
+    "static_w_per_mm2": 0.05557685303303748,
+    "wafer_usd": 14492.011211735304,
+    "d0_per_cm2": 0.1286784328521532,
+    "hbm_usd_per_stack": 232.25682053373023,
+    "package_usd_per_mm2": 1.5089014152684714,
+    "system_usd": 18592.086656429197,
+    "usd_per_kwh": 0.08748734650926376,
+    "pue": 1.2080952197445693,
+    "lifetime_years": 4.809862639328323
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 32.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.4605220492463482,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.05610743363885273
+  },
+  {
+   "sample": 62,
+   "params": {
+    "sram_mm2_per_mb": 1.2009382415331629,
+    "hbm_phy_mm2": 13.3335548300796,
+    "link_mm2_per_gbps": 0.07115696149504964,
+    "uncore_mm2": 85.32484631036107,
+    "hbm_pj_per_bit": 4.40541783708076,
+    "link_pj_per_bit": 3.7658772579354625,
+    "sram_pj_per_bit": 0.11258624299156661,
+    "static_w_per_mm2": 0.07398134508796947,
+    "wafer_usd": 21642.430617695994,
+    "d0_per_cm2": 0.0753415239117095,
+    "hbm_usd_per_stack": 432.6010385769127,
+    "package_usd_per_mm2": 1.0562656503369123,
+    "system_usd": 13366.511117268445,
+    "usd_per_kwh": 0.057226312229992554,
+    "pue": 1.4839048356666007,
+    "lifetime_years": 3.2479632715194313
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "gain": 1.4188923071718813,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.0
+  },
+  {
+   "sample": 63,
+   "params": {
+    "sram_mm2_per_mb": 1.2367670797046992,
+    "hbm_phy_mm2": 8.05102890351741,
+    "link_mm2_per_gbps": 0.14267989020215138,
+    "uncore_mm2": 65.28357537928746,
+    "hbm_pj_per_bit": 3.2498130401548075,
+    "link_pj_per_bit": 7.109442451912376,
+    "sram_pj_per_bit": 0.13457584923185095,
+    "static_w_per_mm2": 0.07979568795766917,
+    "wafer_usd": 18863.95624575728,
+    "d0_per_cm2": 0.07062122112016758,
+    "hbm_usd_per_stack": 427.4963248134847,
+    "package_usd_per_mm2": 1.5216268074268173,
+    "system_usd": 8726.045019362346,
+    "usd_per_kwh": 0.10453263244134944,
+    "pue": 1.181060621513297,
+    "lifetime_years": 3.9651244420669958
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.3577458551294934,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.047971756992583714
+  },
+  {
+   "sample": 64,
+   "params": {
+    "sram_mm2_per_mb": 0.654546860660206,
+    "hbm_phy_mm2": 9.239436747556816,
+    "link_mm2_per_gbps": 0.1291560437654022,
+    "uncore_mm2": 51.26595774154928,
+    "hbm_pj_per_bit": 4.964751102717651,
+    "link_pj_per_bit": 5.967319948261149,
+    "sram_pj_per_bit": 0.11416807025978994,
+    "static_w_per_mm2": 0.0848786445151648,
+    "wafer_usd": 12494.274436031541,
+    "d0_per_cm2": 0.11618390523548697,
+    "hbm_usd_per_stack": 505.1438826915404,
+    "package_usd_per_mm2": 1.3251292002523496,
+    "system_usd": 5979.131718194084,
+    "usd_per_kwh": 0.056913394727371905,
+    "pue": 1.3491271366479736,
+    "lifetime_years": 3.470279707730931
+   },
+   "design": {
+    "tflops": 1800.0,
+    "sram_mb": 64.0,
+    "hbm_stacks": 4.0,
+    "link_gbps": 900.0
+   },
+   "gain": 1.3626935301388483,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.020395417861484466
+  },
+  {
+   "sample": 65,
+   "params": {
+    "sram_mm2_per_mb": 1.3885893702307093,
+    "hbm_phy_mm2": 11.88404330862346,
+    "link_mm2_per_gbps": 0.11823650011248452,
+    "uncore_mm2": 97.21467068454356,
+    "hbm_pj_per_bit": 4.609728096421559,
+    "link_pj_per_bit": 4.719303647400254,
+    "sram_pj_per_bit": 0.16812482283586153,
+    "static_w_per_mm2": 0.053515641445858624,
+    "wafer_usd": 23651.50240505532,
+    "d0_per_cm2": 0.13840267904169598,
+    "hbm_usd_per_stack": 212.4081844581127,
+    "package_usd_per_mm2": 0.846984523643416,
+    "system_usd": 17240.563731824124,
+    "usd_per_kwh": 0.0835635854799095,
+    "pue": 1.2146421142723087,
+    "lifetime_years": 3.5931732095367526
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 32.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.482627536717175,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.053971220012751564
+  },
+  {
+   "sample": 66,
+   "params": {
+    "sram_mm2_per_mb": 1.0378048456105409,
+    "hbm_phy_mm2": 12.899706420755571,
+    "link_mm2_per_gbps": 0.07169709163248078,
+    "uncore_mm2": 73.94777161760939,
+    "hbm_pj_per_bit": 4.458899458589281,
+    "link_pj_per_bit": 6.795658337526197,
+    "sram_pj_per_bit": 0.20149385012912177,
+    "static_w_per_mm2": 0.10146975487810551,
+    "wafer_usd": 19863.881542048595,
+    "d0_per_cm2": 0.1324111370437083,
+    "hbm_usd_per_stack": 295.5891818176531,
+    "package_usd_per_mm2": 0.6433072122706559,
+    "system_usd": 5704.522618606734,
+    "usd_per_kwh": 0.08407294844042733,
+    "pue": 1.1042854923374956,
+    "lifetime_years": 4.610009848377201
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.346485337068178,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.05563368099353472
+  },
+  {
+   "sample": 67,
+   "params": {
+    "sram_mm2_per_mb": 0.6159274487203016,
+    "hbm_phy_mm2": 14.092459242696783,
+    "link_mm2_per_gbps": 0.09207944785300598,
+    "uncore_mm2": 54.89088642639503,
+    "hbm_pj_per_bit": 3.2304198872383134,
+    "link_pj_per_bit": 3.026875600765835,
+    "sram_pj_per_bit": 0.10432539059409368,
+    "static_w_per_mm2": 0.056832434053260175,
+    "wafer_usd": 24557.34869853315,
+    "d0_per_cm2": 0.09738095970288331,
+    "hbm_usd_per_stack": 365.5059574958283,
+    "package_usd_per_mm2": 0.6338946570821138,
+    "system_usd": 5426.9511278922055,
+    "usd_per_kwh": 0.08465406084156424,
+    "pue": 1.221521077597889,
+    "lifetime_years": 3.4910910210506763
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 64.0,
+    "hbm_stacks": 4.0,
+    "link_gbps": 1800.0
+   },
+   "gain": 1.3430068142408769,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.026418042709191125
+  },
+  {
+   "sample": 68,
+   "params": {
+    "sram_mm2_per_mb": 0.5982247315209784,
+    "hbm_phy_mm2": 13.531411755372575,
+    "link_mm2_per_gbps": 0.18652941974698165,
+    "uncore_mm2": 69.05856503941214,
+    "hbm_pj_per_bit": 3.2448491753090383,
+    "link_pj_per_bit": 3.995706677904923,
+    "sram_pj_per_bit": 0.10081521257709293,
+    "static_w_per_mm2": 0.06584776254514221,
+    "wafer_usd": 21932.915701709102,
+    "d0_per_cm2": 0.07459226957830024,
+    "hbm_usd_per_stack": 492.1814368977858,
+    "package_usd_per_mm2": 0.63328245110145,
+    "system_usd": 10536.969231702771,
+    "usd_per_kwh": 0.09781592854104834,
+    "pue": 1.222075510781084,
+    "lifetime_years": 4.693728826569514
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.3983428008243768,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.05347584767269642
+  },
+  {
+   "sample": 69,
+   "params": {
+    "sram_mm2_per_mb": 1.1553707441231782,
+    "hbm_phy_mm2": 12.476129081881105,
+    "link_mm2_per_gbps": 0.09251113318271487,
+    "uncore_mm2": 56.33377078522558,
+    "hbm_pj_per_bit": 3.7766940896197667,
+    "link_pj_per_bit": 3.665035717521747,
+    "sram_pj_per_bit": 0.2557385385020262,
+    "static_w_per_mm2": 0.10795555529819302,
+    "wafer_usd": 17257.195365639203,
+    "d0_per_cm2": 0.11842764415823077,
+    "hbm_usd_per_stack": 444.5147839168836,
+    "package_usd_per_mm2": 0.8400630056817854,
+    "system_usd": 6186.219775677317,
+    "usd_per_kwh": 0.07277531368763346,
+    "pue": 1.285876313200738,
+    "lifetime_years": 4.27474839211584
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 64.0,
+    "hbm_stacks": 4.0,
+    "link_gbps": 1800.0
+   },
+   "gain": 1.3493067170380448,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.017391981970179993
+  },
+  {
+   "sample": 70,
+   "params": {
+    "sram_mm2_per_mb": 1.0602876901560323,
+    "hbm_phy_mm2": 8.313354872170196,
+    "link_mm2_per_gbps": 0.18207025213581815,
+    "uncore_mm2": 59.83558370931758,
+    "hbm_pj_per_bit": 2.9395608873629944,
+    "link_pj_per_bit": 3.2739710740575116,
+    "sram_pj_per_bit": 0.1541158454468034,
+    "static_w_per_mm2": 0.11231111856365408,
+    "wafer_usd": 19516.769496749457,
+    "d0_per_cm2": 0.10179616807310865,
+    "hbm_usd_per_stack": 514.0570610037753,
+    "package_usd_per_mm2": 1.5227757463552594,
+    "system_usd": 10884.182865270037,
+    "usd_per_kwh": 0.10010944012206498,
+    "pue": 1.4920119339901716,
+    "lifetime_years": 3.0454123274133895
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.3840721428347458,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.04558527199796081
+  },
+  {
+   "sample": 71,
+   "params": {
+    "sram_mm2_per_mb": 0.9508821170419348,
+    "hbm_phy_mm2": 12.892649567408839,
+    "link_mm2_per_gbps": 0.11556832078343376,
+    "uncore_mm2": 65.22417204064182,
+    "hbm_pj_per_bit": 3.008642701249984,
+    "link_pj_per_bit": 7.147554761901287,
+    "sram_pj_per_bit": 0.2562487132407751,
+    "static_w_per_mm2": 0.05640310835077442,
+    "wafer_usd": 20722.31840076245,
+    "d0_per_cm2": 0.11925986227709422,
+    "hbm_usd_per_stack": 332.21758026217526,
+    "package_usd_per_mm2": 0.8860894777252235,
+    "system_usd": 7835.690716544105,
+    "usd_per_kwh": 0.09369756207060337,
+    "pue": 1.2657274621966714,
+    "lifetime_years": 4.241112379164251
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.372662874418633,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.04645918799903814
+  },
+  {
+   "sample": 72,
+   "params": {
+    "sram_mm2_per_mb": 1.077587529114767,
+    "hbm_phy_mm2": 15.792803919181825,
+    "link_mm2_per_gbps": 0.13663457529064843,
+    "uncore_mm2": 53.57470251304914,
+    "hbm_pj_per_bit": 2.915209432881809,
+    "link_pj_per_bit": 5.344362275975163,
+    "sram_pj_per_bit": 0.08267504791492802,
+    "static_w_per_mm2": 0.07436845900266319,
+    "wafer_usd": 15022.238515818814,
+    "d0_per_cm2": 0.08022773714049491,
+    "hbm_usd_per_stack": 210.27793986765087,
+    "package_usd_per_mm2": 0.6099741437176333,
+    "system_usd": 6327.857539854135,
+    "usd_per_kwh": 0.1137046188963848,
+    "pue": 1.2175557909406134,
+    "lifetime_years": 4.842539175452254
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.3452801329611312,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.03741219720703737
+  },
+  {
+   "sample": 73,
+   "params": {
+    "sram_mm2_per_mb": 0.5569609438797148,
+    "hbm_phy_mm2": 12.159529723910847,
+    "link_mm2_per_gbps": 0.11343568116314509,
+    "uncore_mm2": 87.16124488157647,
+    "hbm_pj_per_bit": 4.498390205994061,
+    "link_pj_per_bit": 4.397462061829459,
+    "sram_pj_per_bit": 0.19275657359413903,
+    "static_w_per_mm2": 0.06016029625263226,
+    "wafer_usd": 21362.75381780363,
+    "d0_per_cm2": 0.10519648624414574,
+    "hbm_usd_per_stack": 218.46330955094342,
+    "package_usd_per_mm2": 0.7997518983914966,
+    "system_usd": 6027.546679621359,
+    "usd_per_kwh": 0.09600747400931782,
+    "pue": 1.2467660918815158,
+    "lifetime_years": 3.91945375569073
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "gain": 1.3247503231326343,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.0
+  },
+  {
+   "sample": 74,
+   "params": {
+    "sram_mm2_per_mb": 0.9767213311568279,
+    "hbm_phy_mm2": 10.358771420817996,
+    "link_mm2_per_gbps": 0.1966471784298531,
+    "uncore_mm2": 96.66259536295743,
+    "hbm_pj_per_bit": 3.9188357225342823,
+    "link_pj_per_bit": 3.482482781236814,
+    "sram_pj_per_bit": 0.13063161471897075,
+    "static_w_per_mm2": 0.06968334311736187,
+    "wafer_usd": 20114.322492503514,
+    "d0_per_cm2": 0.07447851266170245,
+    "hbm_usd_per_stack": 233.24268738636394,
+    "package_usd_per_mm2": 1.3074302842979357,
+    "system_usd": 8495.1943255556,
+    "usd_per_kwh": 0.0649844862966915,
+    "pue": 1.136430426650119,
+    "lifetime_years": 3.132494655322214
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.4376221003522087,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.024604978417835932
+  },
+  {
+   "sample": 75,
+   "params": {
+    "sram_mm2_per_mb": 0.7922668465467801,
+    "hbm_phy_mm2": 11.00414213766696,
+    "link_mm2_per_gbps": 0.19288457055529556,
+    "uncore_mm2": 89.45194063098353,
+    "hbm_pj_per_bit": 2.915955708233265,
+    "link_pj_per_bit": 5.863602183091576,
+    "sram_pj_per_bit": 0.08136390345982053,
+    "static_w_per_mm2": 0.09595327036095218,
+    "wafer_usd": 15095.852504809502,
+    "d0_per_cm2": 0.1174873472532867,
+    "hbm_usd_per_stack": 571.292405524882,
+    "package_usd_per_mm2": 1.5829630620488995,
+    "system_usd": 10792.657232172342,
+    "usd_per_kwh": 0.053151679384955276,
+    "pue": 1.1212773389922643,
+    "lifetime_years": 3.445870541052421
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.411218599955712,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.05469627395711307
+  },
+  {
+   "sample": 76,
+   "params": {
+    "sram_mm2_per_mb": 0.5545444196261452,
+    "hbm_phy_mm2": 9.76662851714672,
+    "link_mm2_per_gbps": 0.17426625314552074,
+    "uncore_mm2": 65.4427167736196,
+    "hbm_pj_per_bit": 3.1412092888816634,
+    "link_pj_per_bit": 6.778158296059287,
+    "sram_pj_per_bit": 0.2187219760817138,
+    "static_w_per_mm2": 0.06631960793488285,
+    "wafer_usd": 17350.67615929277,
+    "d0_per_cm2": 0.1072730559800672,
+    "hbm_usd_per_stack": 442.52108775006155,
+    "package_usd_per_mm2": 0.6842394287649086,
+    "system_usd": 14210.469221792708,
+    "usd_per_kwh": 0.05443523278759454,
+    "pue": 1.3197012947552098,
+    "lifetime_years": 4.8619881283612685
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.4761403568815714,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.04029753062056218
+  },
+  {
+   "sample": 77,
+   "params": {
+    "sram_mm2_per_mb": 0.6036294700281071,
+    "hbm_phy_mm2": 13.68538774727765,
+    "link_mm2_per_gbps": 0.09611724403637964,
+    "uncore_mm2": 61.3145771693664,
+    "hbm_pj_per_bit": 3.569239819462982,
+    "link_pj_per_bit": 3.6165200902176062,
+    "sram_pj_per_bit": 0.14409634686338907,
+    "static_w_per_mm2": 0.08351262172941308,
+    "wafer_usd": 21128.897928297163,
+    "d0_per_cm2": 0.13017197403245154,
+    "hbm_usd_per_stack": 530.7583629980448,
+    "package_usd_per_mm2": 0.9665529059138314,
+    "system_usd": 17764.052345137556,
+    "usd_per_kwh": 0.10957081988943769,
+    "pue": 1.2800315182072028,
+    "lifetime_years": 3.1726272878249717
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.4709279547747731,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.04222806881695074
+  },
+  {
+   "sample": 78,
+   "params": {
+    "sram_mm2_per_mb": 0.7463766918996506,
+    "hbm_phy_mm2": 13.415308320708508,
+    "link_mm2_per_gbps": 0.11780959763546375,
+    "uncore_mm2": 58.907037254801686,
+    "hbm_pj_per_bit": 4.541232696965881,
+    "link_pj_per_bit": 5.652761821712623,
+    "sram_pj_per_bit": 0.09480617418907622,
+    "static_w_per_mm2": 0.10251430698084593,
+    "wafer_usd": 17507.55578066059,
+    "d0_per_cm2": 0.09192681979907905,
+    "hbm_usd_per_stack": 355.53459891883364,
+    "package_usd_per_mm2": 1.0192161824218684,
+    "system_usd": 19400.713760901028,
+    "usd_per_kwh": 0.09104467955925952,
+    "pue": 1.1974442529369158,
+    "lifetime_years": 3.712297215491721
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 64.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.4952554969991902,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.04307450538126956
+  },
+  {
+   "sample": 79,
+   "params": {
+    "sram_mm2_per_mb": 0.56539570423445,
+    "hbm_phy_mm2": 10.231469722638955,
+    "link_mm2_per_gbps": 0.15860204672442568,
+    "uncore_mm2": 71.23238420264448,
+    "hbm_pj_per_bit": 4.381868989252702,
+    "link_pj_per_bit": 4.085657280097432,
+    "sram_pj_per_bit": 0.18227023408061743,
+    "static_w_per_mm2": 0.05332420679207894,
+    "wafer_usd": 13236.41482639001,
+    "d0_per_cm2": 0.09558933464954039,
+    "hbm_usd_per_stack": 547.5693725549479,
+    "package_usd_per_mm2": 1.206246391971151,
+    "system_usd": 6786.385870697874,
+    "usd_per_kwh": 0.064877372064545,
+    "pue": 1.1154095647263378,
+    "lifetime_years": 4.163085129472481
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 64.0,
+    "hbm_stacks": 4.0,
+    "link_gbps": 1800.0
+   },
+   "gain": 1.3553654616270157,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.027845177312466163
+  },
+  {
+   "sample": 80,
+   "params": {
+    "sram_mm2_per_mb": 1.4155159753483895,
+    "hbm_phy_mm2": 12.48614703052296,
+    "link_mm2_per_gbps": 0.1489918179493789,
+    "uncore_mm2": 69.7208914908692,
+    "hbm_pj_per_bit": 4.2930109481508,
+    "link_pj_per_bit": 4.849561268971688,
+    "sram_pj_per_bit": 0.20455081098507308,
+    "static_w_per_mm2": 0.06270797524689933,
+    "wafer_usd": 20128.772586058843,
+    "d0_per_cm2": 0.0836489262816491,
+    "hbm_usd_per_stack": 289.2306369240913,
+    "package_usd_per_mm2": 0.7930788317140831,
+    "system_usd": 9175.420846904888,
+    "usd_per_kwh": 0.06038003279681181,
+    "pue": 1.3266870561038722,
+    "lifetime_years": 4.17207305247037
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 64.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.4265809697045224,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.0443524756293765
+  },
+  {
+   "sample": 81,
+   "params": {
+    "sram_mm2_per_mb": 0.642139193315711,
+    "hbm_phy_mm2": 13.658422303579911,
+    "link_mm2_per_gbps": 0.13347421454621375,
+    "uncore_mm2": 115.69170612449818,
+    "hbm_pj_per_bit": 4.555268569518095,
+    "link_pj_per_bit": 7.5922049507677905,
+    "sram_pj_per_bit": 0.2705779631536777,
+    "static_w_per_mm2": 0.11053138640713085,
+    "wafer_usd": 24703.186167507003,
+    "d0_per_cm2": 0.14498662654590064,
+    "hbm_usd_per_stack": 295.90175384178906,
+    "package_usd_per_mm2": 0.6832529536041907,
+    "system_usd": 18156.085324723448,
+    "usd_per_kwh": 0.06574714276100087,
+    "pue": 1.4387035856243056,
+    "lifetime_years": 4.9886621484299285
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.5179158950357357,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.02237901273198628
+  },
+  {
+   "sample": 82,
+   "params": {
+    "sram_mm2_per_mb": 0.9893614093411006,
+    "hbm_phy_mm2": 9.757361480079208,
+    "link_mm2_per_gbps": 0.13346142456156113,
+    "uncore_mm2": 104.76772433872823,
+    "hbm_pj_per_bit": 2.8131396168206386,
+    "link_pj_per_bit": 7.091255462086092,
+    "sram_pj_per_bit": 0.20685834075814297,
+    "static_w_per_mm2": 0.11219645053589777,
+    "wafer_usd": 15467.521686033495,
+    "d0_per_cm2": 0.14009501347441533,
+    "hbm_usd_per_stack": 244.85118167800158,
+    "package_usd_per_mm2": 1.2231324385003663,
+    "system_usd": 18173.773053453606,
+    "usd_per_kwh": 0.08108518701195734,
+    "pue": 1.152599200286014,
+    "lifetime_years": 4.902545897959344
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.5105428170421438,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.017287835769954185
+  },
+  {
+   "sample": 83,
+   "params": {
+    "sram_mm2_per_mb": 0.9531338153741761,
+    "hbm_phy_mm2": 9.682325901101956,
+    "link_mm2_per_gbps": 0.1815564587622382,
+    "uncore_mm2": 103.09088299233498,
+    "hbm_pj_per_bit": 4.790839560719884,
+    "link_pj_per_bit": 5.659331048998127,
+    "sram_pj_per_bit": 0.10682856828050775,
+    "static_w_per_mm2": 0.08442023061885386,
+    "wafer_usd": 17423.5765090894,
+    "d0_per_cm2": 0.10306984236928718,
+    "hbm_usd_per_stack": 203.17827532720597,
+    "package_usd_per_mm2": 0.7722297848670964,
+    "system_usd": 7263.216413664777,
+    "usd_per_kwh": 0.0540064771811274,
+    "pue": 1.2371002404978668,
+    "lifetime_years": 3.7729470553390327
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 64.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.4357659252562105,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.03643715872164566
+  },
+  {
+   "sample": 84,
+   "params": {
+    "sram_mm2_per_mb": 1.0623626681798082,
+    "hbm_phy_mm2": 11.468845302980837,
+    "link_mm2_per_gbps": 0.10361420225487945,
+    "uncore_mm2": 56.827610851952585,
+    "hbm_pj_per_bit": 2.9443965394747504,
+    "link_pj_per_bit": 4.107283190994335,
+    "sram_pj_per_bit": 0.09734884371733424,
+    "static_w_per_mm2": 0.06262650747154289,
+    "wafer_usd": 16144.420419729277,
+    "d0_per_cm2": 0.08345125408258718,
+    "hbm_usd_per_stack": 264.7139484873399,
+    "package_usd_per_mm2": 1.2941188398605978,
+    "system_usd": 8266.916865937366,
+    "usd_per_kwh": 0.0698818965590235,
+    "pue": 1.4019810184958517,
+    "lifetime_years": 4.441748931105847
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.3860780868035625,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.03702953107111506
+  },
+  {
+   "sample": 85,
+   "params": {
+    "sram_mm2_per_mb": 1.0984315275001264,
+    "hbm_phy_mm2": 11.969394324530693,
+    "link_mm2_per_gbps": 0.06474986838632903,
+    "uncore_mm2": 106.15967688890515,
+    "hbm_pj_per_bit": 3.8607047800081067,
+    "link_pj_per_bit": 7.545274144613393,
+    "sram_pj_per_bit": 0.10163495805954847,
+    "static_w_per_mm2": 0.055390973230301205,
+    "wafer_usd": 23267.103224912666,
+    "d0_per_cm2": 0.08901594561195261,
+    "hbm_usd_per_stack": 574.0643376231844,
+    "package_usd_per_mm2": 1.2597951990914256,
+    "system_usd": 6829.834625886531,
+    "usd_per_kwh": 0.08653769018857096,
+    "pue": 1.2228451705897665,
+    "lifetime_years": 4.561657115716992
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 64.0,
+    "hbm_stacks": 4.0,
+    "link_gbps": 900.0
+   },
+   "gain": 1.319561635667983,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.04571105471482739
+  },
+  {
+   "sample": 86,
+   "params": {
+    "sram_mm2_per_mb": 1.01365506442046,
+    "hbm_phy_mm2": 13.263370050938132,
+    "link_mm2_per_gbps": 0.0846918009560302,
+    "uncore_mm2": 50.97190381426752,
+    "hbm_pj_per_bit": 3.3289695348062613,
+    "link_pj_per_bit": 6.060495304482107,
+    "sram_pj_per_bit": 0.2672009547297805,
+    "static_w_per_mm2": 0.06547512399166061,
+    "wafer_usd": 16806.250363197574,
+    "d0_per_cm2": 0.13705770684562946,
+    "hbm_usd_per_stack": 263.5236474048972,
+    "package_usd_per_mm2": 1.1702960278547279,
+    "system_usd": 17014.004814241933,
+    "usd_per_kwh": 0.08682489353123476,
+    "pue": 1.1401745506340975,
+    "lifetime_years": 4.186294400573818
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.4989325010946801,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.023677825762939753
+  },
+  {
+   "sample": 87,
+   "params": {
+    "sram_mm2_per_mb": 0.5233788460798064,
+    "hbm_phy_mm2": 9.725374959489201,
+    "link_mm2_per_gbps": 0.1740043579815604,
+    "uncore_mm2": 93.44299283008951,
+    "hbm_pj_per_bit": 2.901979041477113,
+    "link_pj_per_bit": 5.912297940173837,
+    "sram_pj_per_bit": 0.17074697663922672,
+    "static_w_per_mm2": 0.10152413536512944,
+    "wafer_usd": 19652.705404791715,
+    "d0_per_cm2": 0.13131863746067335,
+    "hbm_usd_per_stack": 445.81429461123923,
+    "package_usd_per_mm2": 0.6506778876049606,
+    "system_usd": 9644.948197091993,
+    "usd_per_kwh": 0.05275216624489998,
+    "pue": 1.2019647741263573,
+    "lifetime_years": 3.4629188976835867
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.4391315231964519,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.051357078858224714
+  },
+  {
+   "sample": 88,
+   "params": {
+    "sram_mm2_per_mb": 0.8362584417610197,
+    "hbm_phy_mm2": 10.05094143764924,
+    "link_mm2_per_gbps": 0.0793607940615752,
+    "uncore_mm2": 106.15678378187503,
+    "hbm_pj_per_bit": 2.5958329138960003,
+    "link_pj_per_bit": 4.7239974239914195,
+    "sram_pj_per_bit": 0.1874187427470336,
+    "static_w_per_mm2": 0.05907230324541541,
+    "wafer_usd": 16788.207985045367,
+    "d0_per_cm2": 0.09084237926689519,
+    "hbm_usd_per_stack": 515.8074752398102,
+    "package_usd_per_mm2": 0.6304885292179937,
+    "system_usd": 5439.453068877662,
+    "usd_per_kwh": 0.07548226452635753,
+    "pue": 1.370074325841485,
+    "lifetime_years": 4.686592901759215
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 64.0,
+    "hbm_stacks": 4.0,
+    "link_gbps": 1800.0
+   },
+   "gain": 1.3744670917777837,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 64.0,
+    "hbm_stacks": 4.0,
+    "link_gbps": 1800.0
+   },
+   "qse_regret": 0.0
+  },
+  {
+   "sample": 89,
+   "params": {
+    "sram_mm2_per_mb": 0.8728697013289534,
+    "hbm_phy_mm2": 15.614070158969232,
+    "link_mm2_per_gbps": 0.13456081555282257,
+    "uncore_mm2": 115.13424617951499,
+    "hbm_pj_per_bit": 4.522345407026738,
+    "link_pj_per_bit": 7.220022660050064,
+    "sram_pj_per_bit": 0.08331357972640398,
+    "static_w_per_mm2": 0.10806668250352565,
+    "wafer_usd": 19444.48006658193,
+    "d0_per_cm2": 0.07804340823941093,
+    "hbm_usd_per_stack": 219.24655040489438,
+    "package_usd_per_mm2": 0.673496692484803,
+    "system_usd": 9853.195466357896,
+    "usd_per_kwh": 0.053055311625674124,
+    "pue": 1.2518219079384232,
+    "lifetime_years": 3.259390010085292
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.490636914927406,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.02979809652376697
+  },
+  {
+   "sample": 90,
+   "params": {
+    "sram_mm2_per_mb": 0.5248654664867076,
+    "hbm_phy_mm2": 8.627651584329207,
+    "link_mm2_per_gbps": 0.06670152560911272,
+    "uncore_mm2": 109.9964920373194,
+    "hbm_pj_per_bit": 3.947106173540976,
+    "link_pj_per_bit": 5.612388919076427,
+    "sram_pj_per_bit": 0.29219348579349147,
+    "static_w_per_mm2": 0.08153678801991422,
+    "wafer_usd": 23804.84292531202,
+    "d0_per_cm2": 0.11515910182168795,
+    "hbm_usd_per_stack": 326.9564003417056,
+    "package_usd_per_mm2": 1.1911904918461669,
+    "system_usd": 9097.020374160393,
+    "usd_per_kwh": 0.05917543120120808,
+    "pue": 1.1190338124525592,
+    "lifetime_years": 4.809284198883404
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.4174844458418556,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.04327061883667005
+  },
+  {
+   "sample": 91,
+   "params": {
+    "sram_mm2_per_mb": 0.7482803761705785,
+    "hbm_phy_mm2": 14.297661497467763,
+    "link_mm2_per_gbps": 0.10117842874552287,
+    "uncore_mm2": 53.024980076549184,
+    "hbm_pj_per_bit": 3.676442225933033,
+    "link_pj_per_bit": 3.2719596604377905,
+    "sram_pj_per_bit": 0.20885175797243064,
+    "static_w_per_mm2": 0.07045871507584828,
+    "wafer_usd": 21579.070058691923,
+    "d0_per_cm2": 0.07574921010470533,
+    "hbm_usd_per_stack": 205.89504467531708,
+    "package_usd_per_mm2": 0.6769382814634046,
+    "system_usd": 18454.590398258057,
+    "usd_per_kwh": 0.06358146957820314,
+    "pue": 1.3204116658154728,
+    "lifetime_years": 3.661800797605867
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.5454073826878036,
+   "qse_design": {
+    "tflops": 1400.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 1800.0
+   },
+   "qse_regret": 0.03285726741246653
+  },
+  {
+   "sample": 92,
+   "params": {
+    "sram_mm2_per_mb": 0.6340428372271285,
+    "hbm_phy_mm2": 8.932482895218296,
+    "link_mm2_per_gbps": 0.12265792968355384,
+    "uncore_mm2": 75.05685757193625,
+    "hbm_pj_per_bit": 4.861153759364734,
+    "link_pj_per_bit": 6.767892531288718,
+    "sram_pj_per_bit": 0.23643311973609357,
+    "static_w_per_mm2": 0.052980641880975086,
+    "wafer_usd": 16715.558257276087,
+    "d0_per_cm2": 0.07017607950766211,
+    "hbm_usd_per_stack": 508.1783052311603,
+    "package_usd_per_mm2": 0.7713169600704914,
+    "system_usd": 9057.732090909669,
+    "usd_per_kwh": 0.06148170900738326,
+    "pue": 1.1304548167555195,
+    "lifetime_years": 4.895386487357834
+   },
+   "design": {
+    "tflops": 1800.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 4.0,
+    "link_gbps": 900.0
+   },
+   "gain": 1.415958832652963,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.025103112358067836
+  },
+  {
+   "sample": 93,
+   "params": {
+    "sram_mm2_per_mb": 0.9316983242528784,
+    "hbm_phy_mm2": 11.000571175639518,
+    "link_mm2_per_gbps": 0.15275723698768304,
+    "uncore_mm2": 76.73107283507163,
+    "hbm_pj_per_bit": 4.496439242195464,
+    "link_pj_per_bit": 6.641680820147316,
+    "sram_pj_per_bit": 0.08246700129002353,
+    "static_w_per_mm2": 0.07673913363728067,
+    "wafer_usd": 12323.560533573667,
+    "d0_per_cm2": 0.09401136719656364,
+    "hbm_usd_per_stack": 300.2817849680326,
+    "package_usd_per_mm2": 1.3135095820877374,
+    "system_usd": 6870.341076705993,
+    "usd_per_kwh": 0.0836494034138943,
+    "pue": 1.2711957203877113,
+    "lifetime_years": 4.575472588720151
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.356953118427128,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.04230087360354706
+  },
+  {
+   "sample": 94,
+   "params": {
+    "sram_mm2_per_mb": 1.2204630376525007,
+    "hbm_phy_mm2": 8.375985602241524,
+    "link_mm2_per_gbps": 0.15677839596921972,
+    "uncore_mm2": 56.98590195836289,
+    "hbm_pj_per_bit": 3.948440056251773,
+    "link_pj_per_bit": 3.2023211238376192,
+    "sram_pj_per_bit": 0.08898708677426917,
+    "static_w_per_mm2": 0.11358595696679352,
+    "wafer_usd": 22561.85445126536,
+    "d0_per_cm2": 0.09911062768246856,
+    "hbm_usd_per_stack": 251.47611986322727,
+    "package_usd_per_mm2": 0.7476988670931843,
+    "system_usd": 7478.844720339512,
+    "usd_per_kwh": 0.06799584391473504,
+    "pue": 1.123633779794426,
+    "lifetime_years": 3.5425118426382896
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 64.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.411968671098088,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.03788449677468719
+  },
+  {
+   "sample": 95,
+   "params": {
+    "sram_mm2_per_mb": 0.5276707978206294,
+    "hbm_phy_mm2": 8.310668819815922,
+    "link_mm2_per_gbps": 0.170535507670694,
+    "uncore_mm2": 90.65667553408443,
+    "hbm_pj_per_bit": 4.239079054593144,
+    "link_pj_per_bit": 5.852739746294787,
+    "sram_pj_per_bit": 0.12131565250871992,
+    "static_w_per_mm2": 0.08954783781251172,
+    "wafer_usd": 22905.783072006343,
+    "d0_per_cm2": 0.1418482151154417,
+    "hbm_usd_per_stack": 314.0913071231053,
+    "package_usd_per_mm2": 1.425063045878076,
+    "system_usd": 14038.726327197432,
+    "usd_per_kwh": 0.06031622106954566,
+    "pue": 1.3100022919297418,
+    "lifetime_years": 3.464335343421754
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.4856633080107282,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.022214446900238105
+  },
+  {
+   "sample": 96,
+   "params": {
+    "sram_mm2_per_mb": 0.6287249004397639,
+    "hbm_phy_mm2": 11.293814080638066,
+    "link_mm2_per_gbps": 0.12771645503692514,
+    "uncore_mm2": 51.13619669136336,
+    "hbm_pj_per_bit": 3.099643997393572,
+    "link_pj_per_bit": 4.3835963265010225,
+    "sram_pj_per_bit": 0.10813282002977187,
+    "static_w_per_mm2": 0.09367196193108739,
+    "wafer_usd": 14157.868165935168,
+    "d0_per_cm2": 0.10977191074970513,
+    "hbm_usd_per_stack": 496.66969136934165,
+    "package_usd_per_mm2": 1.4903911160226475,
+    "system_usd": 6379.151973984001,
+    "usd_per_kwh": 0.06100442902992503,
+    "pue": 1.1969031473185936,
+    "lifetime_years": 3.5713803790225938
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.3291046715705357,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.07055015503913409
+  },
+  {
+   "sample": 97,
+   "params": {
+    "sram_mm2_per_mb": 0.6811253918851297,
+    "hbm_phy_mm2": 13.028422540109046,
+    "link_mm2_per_gbps": 0.10586892726858796,
+    "uncore_mm2": 52.27104729450472,
+    "hbm_pj_per_bit": 2.875566254932612,
+    "link_pj_per_bit": 3.8318478764787507,
+    "sram_pj_per_bit": 0.22198713434374412,
+    "static_w_per_mm2": 0.05608057427029165,
+    "wafer_usd": 12862.602725661483,
+    "d0_per_cm2": 0.11356735440803219,
+    "hbm_usd_per_stack": 219.5934740291117,
+    "package_usd_per_mm2": 1.1954229118546886,
+    "system_usd": 6406.521505561464,
+    "usd_per_kwh": 0.08697563430524101,
+    "pue": 1.2254127855682293,
+    "lifetime_years": 3.120808725332989
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.3789509421990742,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.0379289254931392
+  },
+  {
+   "sample": 98,
+   "params": {
+    "sram_mm2_per_mb": 1.077221086064492,
+    "hbm_phy_mm2": 8.017592710160702,
+    "link_mm2_per_gbps": 0.14859637721440083,
+    "uncore_mm2": 110.27833343775376,
+    "hbm_pj_per_bit": 2.8915031182119355,
+    "link_pj_per_bit": 4.818673054108739,
+    "sram_pj_per_bit": 0.20703246955742807,
+    "static_w_per_mm2": 0.06507185894131497,
+    "wafer_usd": 18610.843336245365,
+    "d0_per_cm2": 0.07160952271414994,
+    "hbm_usd_per_stack": 284.70319907884556,
+    "package_usd_per_mm2": 0.800297496509787,
+    "system_usd": 12659.468300825763,
+    "usd_per_kwh": 0.0864050083355552,
+    "pue": 1.359617317336039,
+    "lifetime_years": 4.697815522843442
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.4549275442763774,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.0287464582064354
+  },
+  {
+   "sample": 99,
+   "params": {
+    "sram_mm2_per_mb": 1.3979248678560754,
+    "hbm_phy_mm2": 8.59816532456664,
+    "link_mm2_per_gbps": 0.12929850084353,
+    "uncore_mm2": 67.33359747008491,
+    "hbm_pj_per_bit": 3.11603556979873,
+    "link_pj_per_bit": 6.748529377602579,
+    "sram_pj_per_bit": 0.1609427352310785,
+    "static_w_per_mm2": 0.07370530045839695,
+    "wafer_usd": 13817.346828700049,
+    "d0_per_cm2": 0.12305432295093668,
+    "hbm_usd_per_stack": 518.7696336559408,
+    "package_usd_per_mm2": 1.1540204295575371,
+    "system_usd": 13586.856327822556,
+    "usd_per_kwh": 0.05503025864831375,
+    "pue": 1.2133847462470286,
+    "lifetime_years": 3.811952633214616
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.4501768608180046,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.04819260625606381
+  },
+  {
+   "sample": 100,
+   "params": {
+    "sram_mm2_per_mb": 1.1795975871926625,
+    "hbm_phy_mm2": 8.56300014385589,
+    "link_mm2_per_gbps": 0.0770005788170225,
+    "uncore_mm2": 115.03153740792929,
+    "hbm_pj_per_bit": 2.7603107667549076,
+    "link_pj_per_bit": 6.153729747849613,
+    "sram_pj_per_bit": 0.13759422378055627,
+    "static_w_per_mm2": 0.10771751802927039,
+    "wafer_usd": 12618.545723331299,
+    "d0_per_cm2": 0.12269617618048669,
+    "hbm_usd_per_stack": 567.9235610297649,
+    "package_usd_per_mm2": 1.193224756263326,
+    "system_usd": 8279.856587255917,
+    "usd_per_kwh": 0.11659199486413975,
+    "pue": 1.4108886015316588,
+    "lifetime_years": 4.242557492398804
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 32.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 900.0
+   },
+   "gain": 1.33928077978922,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.031977320093871775
+  },
+  {
+   "sample": 101,
+   "params": {
+    "sram_mm2_per_mb": 0.6709036375695974,
+    "hbm_phy_mm2": 13.484964079489895,
+    "link_mm2_per_gbps": 0.17870829431103372,
+    "uncore_mm2": 87.46164431832563,
+    "hbm_pj_per_bit": 3.2613268851933364,
+    "link_pj_per_bit": 7.846270851479924,
+    "sram_pj_per_bit": 0.0864475452361998,
+    "static_w_per_mm2": 0.06626978168998308,
+    "wafer_usd": 24314.78754897374,
+    "d0_per_cm2": 0.11221700136772446,
+    "hbm_usd_per_stack": 222.65441490175323,
+    "package_usd_per_mm2": 1.0404934415207245,
+    "system_usd": 19951.60615555497,
+    "usd_per_kwh": 0.11279859209392215,
+    "pue": 1.2106486342236045,
+    "lifetime_years": 3.40734777676467
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.5300764539379688,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.013318784628967295
+  },
+  {
+   "sample": 102,
+   "params": {
+    "sram_mm2_per_mb": 0.6715560377989748,
+    "hbm_phy_mm2": 9.307095735909671,
+    "link_mm2_per_gbps": 0.0757601199721271,
+    "uncore_mm2": 65.2162150802877,
+    "hbm_pj_per_bit": 4.3097961881506235,
+    "link_pj_per_bit": 5.031738870009303,
+    "sram_pj_per_bit": 0.10755092300296427,
+    "static_w_per_mm2": 0.10397326395123795,
+    "wafer_usd": 16522.98470640873,
+    "d0_per_cm2": 0.07869752409053553,
+    "hbm_usd_per_stack": 398.3288902611203,
+    "package_usd_per_mm2": 0.6323146543049774,
+    "system_usd": 5157.340307688646,
+    "usd_per_kwh": 0.09901678420350035,
+    "pue": 1.2102726399771022,
+    "lifetime_years": 4.117558601270739
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 64.0,
+    "hbm_stacks": 4.0,
+    "link_gbps": 1800.0
+   },
+   "gain": 1.341464987638249,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.014182577179923328
+  },
+  {
+   "sample": 103,
+   "params": {
+    "sram_mm2_per_mb": 0.8158159806171326,
+    "hbm_phy_mm2": 15.932753416505768,
+    "link_mm2_per_gbps": 0.06669487816544362,
+    "uncore_mm2": 118.42473015396837,
+    "hbm_pj_per_bit": 4.045942166217334,
+    "link_pj_per_bit": 7.977068221107237,
+    "sram_pj_per_bit": 0.102229934200077,
+    "static_w_per_mm2": 0.06470297727937928,
+    "wafer_usd": 13085.752288726893,
+    "d0_per_cm2": 0.14882516404507645,
+    "hbm_usd_per_stack": 275.6789866331989,
+    "package_usd_per_mm2": 0.7652862528552239,
+    "system_usd": 10622.831275279726,
+    "usd_per_kwh": 0.10840206775814176,
+    "pue": 1.3026970255111192,
+    "lifetime_years": 3.023399820930944
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.4561786500102734,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.03856862611737899
+  },
+  {
+   "sample": 104,
+   "params": {
+    "sram_mm2_per_mb": 0.714592739845259,
+    "hbm_phy_mm2": 12.38973216054761,
+    "link_mm2_per_gbps": 0.10659015047412167,
+    "uncore_mm2": 60.279222788482016,
+    "hbm_pj_per_bit": 3.186102408491612,
+    "link_pj_per_bit": 4.563938660074534,
+    "sram_pj_per_bit": 0.08117560078471378,
+    "static_w_per_mm2": 0.08628099306775978,
+    "wafer_usd": 22409.432672496227,
+    "d0_per_cm2": 0.07950673885522085,
+    "hbm_usd_per_stack": 478.05456244990756,
+    "package_usd_per_mm2": 0.886035449108725,
+    "system_usd": 7209.57523646704,
+    "usd_per_kwh": 0.08269717044261966,
+    "pue": 1.1627519732256142,
+    "lifetime_years": 3.5068131507239815
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 64.0,
+    "hbm_stacks": 4.0,
+    "link_gbps": 1800.0
+   },
+   "gain": 1.359624362486605,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.028857890127356622
+  },
+  {
+   "sample": 105,
+   "params": {
+    "sram_mm2_per_mb": 1.2219244563362661,
+    "hbm_phy_mm2": 10.830157954477546,
+    "link_mm2_per_gbps": 0.19124541752326302,
+    "uncore_mm2": 63.505408614673534,
+    "hbm_pj_per_bit": 2.947736207646447,
+    "link_pj_per_bit": 5.074254605326045,
+    "sram_pj_per_bit": 0.23327558299108092,
+    "static_w_per_mm2": 0.10034517466550813,
+    "wafer_usd": 14279.120575659425,
+    "d0_per_cm2": 0.08128397438701812,
+    "hbm_usd_per_stack": 288.18717333547494,
+    "package_usd_per_mm2": 0.8900756897331092,
+    "system_usd": 6493.614458311342,
+    "usd_per_kwh": 0.05833763806754621,
+    "pue": 1.3845367301185765,
+    "lifetime_years": 3.5096068605250412
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.3858221105061832,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.04297866821156715
+  },
+  {
+   "sample": 106,
+   "params": {
+    "sram_mm2_per_mb": 1.3857402163511932,
+    "hbm_phy_mm2": 11.581682038309738,
+    "link_mm2_per_gbps": 0.06245443024624546,
+    "uncore_mm2": 93.86359988701504,
+    "hbm_pj_per_bit": 2.833876595017179,
+    "link_pj_per_bit": 4.504521392609345,
+    "sram_pj_per_bit": 0.14241643393294737,
+    "static_w_per_mm2": 0.05192463417431804,
+    "wafer_usd": 23342.0308529289,
+    "d0_per_cm2": 0.08671836692894096,
+    "hbm_usd_per_stack": 388.4725248352893,
+    "package_usd_per_mm2": 0.7710764776469322,
+    "system_usd": 11285.397199980542,
+    "usd_per_kwh": 0.10544090288531097,
+    "pue": 1.1631955502143612,
+    "lifetime_years": 3.719763499151538
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 32.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 900.0
+   },
+   "gain": 1.4438291709546593,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.010553805779925263
+  },
+  {
+   "sample": 107,
+   "params": {
+    "sram_mm2_per_mb": 0.8906307174115105,
+    "hbm_phy_mm2": 8.598717680524635,
+    "link_mm2_per_gbps": 0.12296845217145913,
+    "uncore_mm2": 119.93606573902493,
+    "hbm_pj_per_bit": 4.374253292894404,
+    "link_pj_per_bit": 4.988703986635585,
+    "sram_pj_per_bit": 0.10460257115727385,
+    "static_w_per_mm2": 0.05491073554854311,
+    "wafer_usd": 22836.05364860987,
+    "d0_per_cm2": 0.12287701684030462,
+    "hbm_usd_per_stack": 465.3396516850097,
+    "package_usd_per_mm2": 0.9495894695496413,
+    "system_usd": 5341.159463771365,
+    "usd_per_kwh": 0.08250575521960266,
+    "pue": 1.2869908452475356,
+    "lifetime_years": 3.068822011803604
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 64.0,
+    "hbm_stacks": 4.0,
+    "link_gbps": 1800.0
+   },
+   "gain": 1.3413213889251723,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.02217519079761554
+  },
+  {
+   "sample": 108,
+   "params": {
+    "sram_mm2_per_mb": 0.764139034126883,
+    "hbm_phy_mm2": 12.542261748925497,
+    "link_mm2_per_gbps": 0.07047812506907618,
+    "uncore_mm2": 63.36318628084651,
+    "hbm_pj_per_bit": 2.921038348780284,
+    "link_pj_per_bit": 6.197370181011451,
+    "sram_pj_per_bit": 0.13324289266855446,
+    "static_w_per_mm2": 0.08768546537331234,
+    "wafer_usd": 16087.495414548823,
+    "d0_per_cm2": 0.0970224392937245,
+    "hbm_usd_per_stack": 229.0598010948441,
+    "package_usd_per_mm2": 0.9135263310097897,
+    "system_usd": 19957.038073608244,
+    "usd_per_kwh": 0.09657209372530935,
+    "pue": 1.363536089235189,
+    "lifetime_years": 4.531156914406928
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.5136347746708525,
+   "qse_design": {
+    "tflops": 1400.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 1800.0
+   },
+   "qse_regret": 0.03720655614291468
+  },
+  {
+   "sample": 109,
+   "params": {
+    "sram_mm2_per_mb": 0.5360832846069754,
+    "hbm_phy_mm2": 13.927392425324587,
+    "link_mm2_per_gbps": 0.15623324489437349,
+    "uncore_mm2": 89.09455971979567,
+    "hbm_pj_per_bit": 4.711902536307143,
+    "link_pj_per_bit": 3.1917757278165855,
+    "sram_pj_per_bit": 0.0900786081513602,
+    "static_w_per_mm2": 0.11203151281730846,
+    "wafer_usd": 16219.750255801044,
+    "d0_per_cm2": 0.1438777091590034,
+    "hbm_usd_per_stack": 337.37416340445253,
+    "package_usd_per_mm2": 0.9183768943718875,
+    "system_usd": 15295.747844165851,
+    "usd_per_kwh": 0.07510647801796644,
+    "pue": 1.1624944526550123,
+    "lifetime_years": 3.735697558381097
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "gain": 1.4374190184723552,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.0
+  },
+  {
+   "sample": 110,
+   "params": {
+    "sram_mm2_per_mb": 0.6278963074673584,
+    "hbm_phy_mm2": 14.9740520828675,
+    "link_mm2_per_gbps": 0.16738176076881384,
+    "uncore_mm2": 55.80550126104809,
+    "hbm_pj_per_bit": 3.1772136856601425,
+    "link_pj_per_bit": 6.653962940821043,
+    "sram_pj_per_bit": 0.08253517105358214,
+    "static_w_per_mm2": 0.05013979975031111,
+    "wafer_usd": 13749.786735162019,
+    "d0_per_cm2": 0.14230406664085501,
+    "hbm_usd_per_stack": 339.42951113479427,
+    "package_usd_per_mm2": 0.712231792386876,
+    "system_usd": 6721.257017067487,
+    "usd_per_kwh": 0.05632316987041053,
+    "pue": 1.314103222102625,
+    "lifetime_years": 3.325233727144882
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.4004442166105389,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.05404030037796792
+  },
+  {
+   "sample": 111,
+   "params": {
+    "sram_mm2_per_mb": 0.9878954020129385,
+    "hbm_phy_mm2": 15.751695577759008,
+    "link_mm2_per_gbps": 0.1264453905154537,
+    "uncore_mm2": 61.449059839691465,
+    "hbm_pj_per_bit": 2.8010386103949783,
+    "link_pj_per_bit": 3.955250054482557,
+    "sram_pj_per_bit": 0.15096690056977663,
+    "static_w_per_mm2": 0.06024837426293187,
+    "wafer_usd": 12063.519630632676,
+    "d0_per_cm2": 0.12790745969178335,
+    "hbm_usd_per_stack": 370.3254130653838,
+    "package_usd_per_mm2": 1.2237886337401076,
+    "system_usd": 8658.250816861657,
+    "usd_per_kwh": 0.0609912012956062,
+    "pue": 1.328191208064747,
+    "lifetime_years": 3.7120862905019334
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 32.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 900.0
+   },
+   "gain": 1.4115093581081108,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.02065621288337538
+  },
+  {
+   "sample": 112,
+   "params": {
+    "sram_mm2_per_mb": 0.6806384182011889,
+    "hbm_phy_mm2": 14.435188807947618,
+    "link_mm2_per_gbps": 0.193145961408374,
+    "uncore_mm2": 99.30744072969993,
+    "hbm_pj_per_bit": 4.656448988999562,
+    "link_pj_per_bit": 5.369259845255365,
+    "sram_pj_per_bit": 0.11137716162645893,
+    "static_w_per_mm2": 0.10483953838423743,
+    "wafer_usd": 20477.06113427883,
+    "d0_per_cm2": 0.0781426273044737,
+    "hbm_usd_per_stack": 588.9337661780963,
+    "package_usd_per_mm2": 1.5096461806458645,
+    "system_usd": 8389.287409904478,
+    "usd_per_kwh": 0.07400908352772356,
+    "pue": 1.2490300650153294,
+    "lifetime_years": 3.8810951187901703
+   },
+   "design": {
+    "tflops": 1800.0,
+    "sram_mb": 64.0,
+    "hbm_stacks": 4.0,
+    "link_gbps": 900.0
+   },
+   "gain": 1.3802848139381108,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.021410612169295407
+  },
+  {
+   "sample": 113,
+   "params": {
+    "sram_mm2_per_mb": 0.6715786397572662,
+    "hbm_phy_mm2": 8.939817131798062,
+    "link_mm2_per_gbps": 0.18592722483771815,
+    "uncore_mm2": 89.96743130174163,
+    "hbm_pj_per_bit": 4.951253022127939,
+    "link_pj_per_bit": 5.95045994560121,
+    "sram_pj_per_bit": 0.12288662009871931,
+    "static_w_per_mm2": 0.10081571460841311,
+    "wafer_usd": 14346.318446924837,
+    "d0_per_cm2": 0.14986231227446095,
+    "hbm_usd_per_stack": 305.03936332395074,
+    "package_usd_per_mm2": 0.9026632576460125,
+    "system_usd": 13039.334873749178,
+    "usd_per_kwh": 0.06529100288492348,
+    "pue": 1.262696849338256,
+    "lifetime_years": 3.5849452098690375
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 32.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.44160705729549,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.07331467896849664
+  },
+  {
+   "sample": 114,
+   "params": {
+    "sram_mm2_per_mb": 0.5132360243045123,
+    "hbm_phy_mm2": 12.02320170114309,
+    "link_mm2_per_gbps": 0.11999482758596314,
+    "uncore_mm2": 67.88357024182517,
+    "hbm_pj_per_bit": 3.2328486190827053,
+    "link_pj_per_bit": 3.11411759380374,
+    "sram_pj_per_bit": 0.12032065539015604,
+    "static_w_per_mm2": 0.09530317063531937,
+    "wafer_usd": 17205.556897367263,
+    "d0_per_cm2": 0.0806028163188178,
+    "hbm_usd_per_stack": 231.33123287857873,
+    "package_usd_per_mm2": 0.9628712129749417,
+    "system_usd": 9620.707569141774,
+    "usd_per_kwh": 0.07480398927943929,
+    "pue": 1.3208783600584546,
+    "lifetime_years": 3.5855425630117947
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.4449667023691928,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.030149831753014222
+  },
+  {
+   "sample": 115,
+   "params": {
+    "sram_mm2_per_mb": 0.7712642684550363,
+    "hbm_phy_mm2": 10.047855444691503,
+    "link_mm2_per_gbps": 0.12700166493398862,
+    "uncore_mm2": 51.5177599109884,
+    "hbm_pj_per_bit": 4.071812969243481,
+    "link_pj_per_bit": 6.590505944861495,
+    "sram_pj_per_bit": 0.12973042168925464,
+    "static_w_per_mm2": 0.05131726070030108,
+    "wafer_usd": 20107.76566872401,
+    "d0_per_cm2": 0.11353408549587815,
+    "hbm_usd_per_stack": 457.6574891309866,
+    "package_usd_per_mm2": 0.6882823928385803,
+    "system_usd": 11045.85557467045,
+    "usd_per_kwh": 0.07007300377919695,
+    "pue": 1.1214474607389178,
+    "lifetime_years": 4.149407468317792
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.4353763358295024,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.05132415500460619
+  },
+  {
+   "sample": 116,
+   "params": {
+    "sram_mm2_per_mb": 0.8711834475954219,
+    "hbm_phy_mm2": 13.974947188478847,
+    "link_mm2_per_gbps": 0.09164645283927339,
+    "uncore_mm2": 71.50099039288457,
+    "hbm_pj_per_bit": 2.9932937714162575,
+    "link_pj_per_bit": 4.841031150322649,
+    "sram_pj_per_bit": 0.14992432922122392,
+    "static_w_per_mm2": 0.053218575494861586,
+    "wafer_usd": 24256.758081323875,
+    "d0_per_cm2": 0.13108147898126704,
+    "hbm_usd_per_stack": 508.4618952088414,
+    "package_usd_per_mm2": 0.9695286598211182,
+    "system_usd": 8442.691915594287,
+    "usd_per_kwh": 0.09427758288589136,
+    "pue": 1.494364937359085,
+    "lifetime_years": 4.4129130377677726
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 64.0,
+    "hbm_stacks": 4.0,
+    "link_gbps": 1800.0
+   },
+   "gain": 1.3493466496931006,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.025585631006984633
+  },
+  {
+   "sample": 117,
+   "params": {
+    "sram_mm2_per_mb": 0.5527321811639242,
+    "hbm_phy_mm2": 13.935480483539903,
+    "link_mm2_per_gbps": 0.10373180383749557,
+    "uncore_mm2": 50.54852833959819,
+    "hbm_pj_per_bit": 2.9819824080920174,
+    "link_pj_per_bit": 7.2924630629578955,
+    "sram_pj_per_bit": 0.15234846204461158,
+    "static_w_per_mm2": 0.09611835391074473,
+    "wafer_usd": 16588.00348246125,
+    "d0_per_cm2": 0.0704204267294168,
+    "hbm_usd_per_stack": 388.93978746324206,
+    "package_usd_per_mm2": 0.7917413719166994,
+    "system_usd": 6062.100661871184,
+    "usd_per_kwh": 0.09116641641941373,
+    "pue": 1.3297526014553631,
+    "lifetime_years": 3.4039444189455907
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.3388071875012106,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.06653198779081548
+  },
+  {
+   "sample": 118,
+   "params": {
+    "sram_mm2_per_mb": 0.5265935811189341,
+    "hbm_phy_mm2": 14.076895230361734,
+    "link_mm2_per_gbps": 0.13896905405923768,
+    "uncore_mm2": 55.92350288453758,
+    "hbm_pj_per_bit": 4.300199140914005,
+    "link_pj_per_bit": 4.3789188152199285,
+    "sram_pj_per_bit": 0.2257820826859813,
+    "static_w_per_mm2": 0.10592808947484975,
+    "wafer_usd": 13464.28524068613,
+    "d0_per_cm2": 0.10102150530376432,
+    "hbm_usd_per_stack": 465.11228013890053,
+    "package_usd_per_mm2": 1.5338163880306661,
+    "system_usd": 12542.644019786585,
+    "usd_per_kwh": 0.08868736179294182,
+    "pue": 1.4795764987019906,
+    "lifetime_years": 3.2005400606880285
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 64.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.408968257294096,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.06012444420505392
+  },
+  {
+   "sample": 119,
+   "params": {
+    "sram_mm2_per_mb": 0.9832095919200163,
+    "hbm_phy_mm2": 13.079749592759214,
+    "link_mm2_per_gbps": 0.09538671496537063,
+    "uncore_mm2": 83.56401574464462,
+    "hbm_pj_per_bit": 3.4136975350593244,
+    "link_pj_per_bit": 3.2130998422784374,
+    "sram_pj_per_bit": 0.13294485497452058,
+    "static_w_per_mm2": 0.05007691526306973,
+    "wafer_usd": 20304.95470932539,
+    "d0_per_cm2": 0.13826443729887847,
+    "hbm_usd_per_stack": 243.36329079287543,
+    "package_usd_per_mm2": 1.4356740607527807,
+    "system_usd": 7042.557685250514,
+    "usd_per_kwh": 0.05117202376432684,
+    "pue": 1.214358872446263,
+    "lifetime_years": 3.759337743075451
+   },
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.3917635094058187,
+   "qse_design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 6.0,
+    "link_gbps": 900.0
+   },
+   "qse_regret": 0.036900392964204
+  }
+ ]
+}

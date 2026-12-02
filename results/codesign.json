@@ -1,0 +1,1102 @@
+{
+ "space_size": 36960,
+ "solvers": [
+  {
+   "model": "team",
+   "lam": 0,
+   "design": {
+    "tflops": 1650.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 7.0,
+    "link_gbps": 600.0
+   },
+   "value": 0.3972078193860906,
+   "gain": 1.4876650635684445,
+   "exhaustive_evals": 19537,
+   "exhaustive_s": 2.42049675699991,
+   "bnb_evals": 3316,
+   "bnb_bounds": 391,
+   "bnb_s": 3.7466054789997543
+  },
+  {
+   "model": "sse",
+   "lam": 0,
+   "design": {
+    "tflops": 1650.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 7.0,
+    "link_gbps": 600.0
+   },
+   "value": 0.3972078193860906,
+   "gain": 1.4876650635684445,
+   "exhaustive_evals": 19537,
+   "exhaustive_s": 3.032527869000205,
+   "bnb_evals": 3316,
+   "bnb_bounds": 391,
+   "bnb_s": 3.9226591149999877
+  },
+  {
+   "model": "wse",
+   "lam": 0,
+   "design": {
+    "tflops": 1650.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 7.0,
+    "link_gbps": 600.0
+   },
+   "value": 0.3972078193860906,
+   "gain": 1.4876650635684445,
+   "exhaustive_evals": 19537,
+   "exhaustive_s": 2.783806198000093,
+   "bnb_evals": 3316,
+   "bnb_bounds": 391,
+   "bnb_s": 3.8929249869997875
+  },
+  {
+   "model": "qse",
+   "lam": 1,
+   "design": {
+    "tflops": 1550.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 7.0,
+    "link_gbps": 1200.0
+   },
+   "value": 0.35962319026336687,
+   "gain": 1.4327894238244039,
+   "exhaustive_evals": 19537,
+   "exhaustive_s": 3.566893428000185,
+   "bnb_evals": 15451,
+   "bnb_bounds": 873,
+   "bnb_s": 10.375626304999969
+  },
+  {
+   "model": "qse",
+   "lam": 2,
+   "design": {
+    "tflops": 1550.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 7.0,
+    "link_gbps": 1200.0
+   },
+   "value": 0.37236141812038126,
+   "gain": 1.4511573610930937,
+   "exhaustive_evals": 19537,
+   "exhaustive_s": 3.2016145360003065,
+   "bnb_evals": 12769,
+   "bnb_bounds": 763,
+   "bnb_s": 9.03000102299984
+  },
+  {
+   "model": "qse",
+   "lam": 3,
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 7.0,
+    "link_gbps": 900.0
+   },
+   "value": 0.3733647647073462,
+   "gain": 1.4526141055660837,
+   "exhaustive_evals": 19537,
+   "exhaustive_s": 3.47374819200013,
+   "bnb_evals": 10969,
+   "bnb_bounds": 711,
+   "bnb_s": 8.191357273999984
+  },
+  {
+   "model": "qse",
+   "lam": 5,
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 7.0,
+    "link_gbps": 900.0
+   },
+   "value": 0.37451013592112875,
+   "gain": 1.4542788411354397,
+   "exhaustive_evals": 19537,
+   "exhaustive_s": 2.530931775999761,
+   "bnb_evals": 8737,
+   "bnb_bounds": 619,
+   "bnb_s": 6.864968374
+  },
+  {
+   "model": "qse",
+   "lam": 10,
+   "design": {
+    "tflops": 1650.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 7.0,
+    "link_gbps": 600.0
+   },
+   "value": 0.3823289836270061,
+   "gain": 1.4656941952178741,
+   "exhaustive_evals": 19537,
+   "exhaustive_s": 2.8575119799997992,
+   "bnb_evals": 5673,
+   "bnb_bounds": 521,
+   "bnb_s": 5.321184642999924
+  },
+  {
+   "model": "qse",
+   "lam": 20,
+   "design": {
+    "tflops": 1650.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 7.0,
+    "link_gbps": 600.0
+   },
+   "value": 0.3971248479521551,
+   "gain": 1.4875416349854984,
+   "exhaustive_evals": 19537,
+   "exhaustive_s": 2.9773301650002395,
+   "bnb_evals": 4104,
+   "bnb_bounds": 431,
+   "bnb_s": 4.216767914000229
+  },
+  {
+   "model": "qse",
+   "lam": 50,
+   "design": {
+    "tflops": 1650.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 7.0,
+    "link_gbps": 600.0
+   },
+   "value": 0.39948420610477337,
+   "gain": 1.4910554219803784,
+   "exhaustive_evals": 19537,
+   "exhaustive_s": 3.264431491999858,
+   "bnb_evals": 3430,
+   "bnb_bounds": 399,
+   "bnb_s": 3.9012369689999105
+  },
+  {
+   "model": "qse",
+   "lam": 100,
+   "design": {
+    "tflops": 1650.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 7.0,
+    "link_gbps": 600.0
+   },
+   "value": 0.39843984589157455,
+   "gain": 1.4894990358773101,
+   "exhaustive_evals": 19537,
+   "exhaustive_s": 3.133718639000108,
+   "bnb_evals": 3346,
+   "bnb_bounds": 393,
+   "bnb_s": 3.890890433000095
+  }
+ ],
+ "lam": [
+  1,
+  2,
+  3,
+  5,
+  10,
+  20,
+  50,
+  100
+ ],
+ "robustness": [
+  {
+   "lam": 1,
+   "qse_opt": 0.35962319026336687,
+   "sse_design_under_qse": 0.3298481011355824,
+   "regret_pct": 3.0222799586273164
+  },
+  {
+   "lam": 2,
+   "qse_opt": 0.37236141812038126,
+   "sse_design_under_qse": 0.3508111526483054,
+   "regret_pct": 2.178414950920926
+  },
+  {
+   "lam": 3,
+   "qse_opt": 0.3733647647073462,
+   "sse_design_under_qse": 0.35918638228697175,
+   "regret_pct": 1.4279372411507563
+  },
+  {
+   "lam": 5,
+   "qse_opt": 0.37451013592112875,
+   "sse_design_under_qse": 0.3688704282418662,
+   "regret_pct": 0.5655640769190562
+  },
+  {
+   "lam": 10,
+   "qse_opt": 0.3823289836270061,
+   "sse_design_under_qse": 0.3823289836270061,
+   "regret_pct": 0.0
+  },
+  {
+   "lam": 20,
+   "qse_opt": 0.3971248479521551,
+   "sse_design_under_qse": 0.3971248479521551,
+   "regret_pct": 0.0
+  },
+  {
+   "lam": 50,
+   "qse_opt": 0.39948420610477337,
+   "sse_design_under_qse": 0.39948420610477337,
+   "regret_pct": 0.0
+  },
+  {
+   "lam": 100,
+   "qse_opt": 0.39843984589157455,
+   "sse_design_under_qse": 0.39843984589157455,
+   "regret_pct": 0.0
+  }
+ ],
+ "sse_detail": {
+  "llm-serve": {
+   "config": {
+    "tp": 2,
+    "batch": 256,
+    "wq": "fp8"
+   },
+   "throughput": 2322.3095929341644
+  },
+  "llm-train": {
+   "config": {
+    "tp": 4,
+    "pp": 1,
+    "dp": 256,
+    "mbs": 1,
+    "recompute": "none"
+   },
+   "throughput": 2224.6490980307876
+  },
+  "dlrm-infer": {
+   "config": {
+    "batch": 65536,
+    "n_dev": 1,
+    "emb_dtype": "int8"
+   },
+   "throughput": 37682151.79571115
+  }
+ },
+ "reference_detail": {
+  "llm-serve": {
+   "config": {
+    "tp": 2,
+    "batch": 128,
+    "wq": "fp8"
+   },
+   "throughput": 1369.4091750097407
+  },
+  "llm-train": {
+   "config": {
+    "tp": 8,
+    "pp": 1,
+    "dp": 128,
+    "mbs": 2,
+    "recompute": "none"
+   },
+   "throughput": 1206.5945219018276
+  },
+  "dlrm-infer": {
+   "config": {
+    "batch": 65536,
+    "n_dev": 1,
+    "emb_dtype": "int8"
+   },
+   "throughput": 22257335.281405494
+  }
+ },
+ "mix": [
+  {
+   "serve": 0.0,
+   "train": 0.0,
+   "dlrm": 1.0,
+   "design": {
+    "tflops": 1800.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 4.0,
+    "link_gbps": 225.0
+   },
+   "gain": 1.5833299322792782
+  },
+  {
+   "serve": 0.0,
+   "train": 0.1,
+   "dlrm": 0.9,
+   "design": {
+    "tflops": 1800.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 4.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.547040306090432
+  },
+  {
+   "serve": 0.0,
+   "train": 0.2,
+   "dlrm": 0.8,
+   "design": {
+    "tflops": 1800.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 4.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.5173320037530782
+  },
+  {
+   "serve": 0.0,
+   "train": 0.30000000000000004,
+   "dlrm": 0.7,
+   "design": {
+    "tflops": 1800.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 4.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.4881941993040424
+  },
+  {
+   "serve": 0.0,
+   "train": 0.4,
+   "dlrm": 0.6,
+   "design": {
+    "tflops": 1800.0,
+    "sram_mb": 64.0,
+    "hbm_stacks": 4.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.4600362802923237
+  },
+  {
+   "serve": 0.0,
+   "train": 0.5,
+   "dlrm": 0.5,
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 64.0,
+    "hbm_stacks": 4.0,
+    "link_gbps": 1800.0
+   },
+   "gain": 1.458666399860787
+  },
+  {
+   "serve": 0.0,
+   "train": 0.6000000000000001,
+   "dlrm": 0.3999999999999999,
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 64.0,
+    "hbm_stacks": 4.0,
+    "link_gbps": 1800.0
+   },
+   "gain": 1.465245501573768
+  },
+  {
+   "serve": 0.0,
+   "train": 0.7000000000000001,
+   "dlrm": 0.29999999999999993,
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 64.0,
+    "hbm_stacks": 4.0,
+    "link_gbps": 1800.0
+   },
+   "gain": 1.4718542773639431
+  },
+  {
+   "serve": 0.0,
+   "train": 0.8,
+   "dlrm": 0.19999999999999996,
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 64.0,
+    "hbm_stacks": 4.0,
+    "link_gbps": 1800.0
+   },
+   "gain": 1.4784928610719026
+  },
+  {
+   "serve": 0.0,
+   "train": 0.9,
+   "dlrm": 0.09999999999999998,
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 64.0,
+    "hbm_stacks": 4.0,
+    "link_gbps": 1800.0
+   },
+   "gain": 1.4851613871419054
+  },
+  {
+   "serve": 0.0,
+   "train": 1.0,
+   "dlrm": 0.0,
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 16.0,
+    "hbm_stacks": 4.0,
+    "link_gbps": 1800.0
+   },
+   "gain": 1.5024042568324556
+  },
+  {
+   "serve": 0.1,
+   "train": 0.0,
+   "dlrm": 0.9,
+   "design": {
+    "tflops": 1800.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 4.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.507712767061917
+  },
+  {
+   "serve": 0.1,
+   "train": 0.1,
+   "dlrm": 0.8,
+   "design": {
+    "tflops": 1800.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 4.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.4787596838452568
+  },
+  {
+   "serve": 0.1,
+   "train": 0.2,
+   "dlrm": 0.7,
+   "design": {
+    "tflops": 1800.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 4.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.4503625958062354
+  },
+  {
+   "serve": 0.1,
+   "train": 0.30000000000000004,
+   "dlrm": 0.6,
+   "design": {
+    "tflops": 1800.0,
+    "sram_mb": 64.0,
+    "hbm_stacks": 4.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.4229286015932388
+  },
+  {
+   "serve": 0.1,
+   "train": 0.4,
+   "dlrm": 0.5,
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 64.0,
+    "hbm_stacks": 4.0,
+    "link_gbps": 1800.0
+   },
+   "gain": 1.424177348863695
+  },
+  {
+   "serve": 0.1,
+   "train": 0.5,
+   "dlrm": 0.4,
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 64.0,
+    "hbm_stacks": 4.0,
+    "link_gbps": 1800.0
+   },
+   "gain": 1.4306008927503522
+  },
+  {
+   "serve": 0.1,
+   "train": 0.6000000000000001,
+   "dlrm": 0.29999999999999993,
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.4370638375626208
+  },
+  {
+   "serve": 0.1,
+   "train": 0.7000000000000001,
+   "dlrm": 0.19999999999999996,
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.446373823917286
+  },
+  {
+   "serve": 0.1,
+   "train": 0.8,
+   "dlrm": 0.09999999999999998,
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 64.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.4614813074621977
+  },
+  {
+   "serve": 0.1,
+   "train": 0.9,
+   "dlrm": 0.0,
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 16.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.4864393534966893
+  },
+  {
+   "serve": 0.2,
+   "train": 0.0,
+   "dlrm": 0.8,
+   "design": {
+    "tflops": 1800.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 4.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.4411679165517552
+  },
+  {
+   "serve": 0.2,
+   "train": 0.1,
+   "dlrm": 0.7000000000000001,
+   "design": {
+    "tflops": 1800.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 4.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.4134927150620074
+  },
+  {
+   "serve": 0.2,
+   "train": 0.2,
+   "dlrm": 0.6000000000000001,
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.4028849558964867
+  },
+  {
+   "serve": 0.2,
+   "train": 0.30000000000000004,
+   "dlrm": 0.5,
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.4119735151206292
+  },
+  {
+   "serve": 0.2,
+   "train": 0.4,
+   "dlrm": 0.4,
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.4211209543751147
+  },
+  {
+   "serve": 0.2,
+   "train": 0.5,
+   "dlrm": 0.30000000000000004,
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.4303276551129198
+  },
+  {
+   "serve": 0.2,
+   "train": 0.6000000000000001,
+   "dlrm": 0.19999999999999996,
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.4395940012582569
+  },
+  {
+   "serve": 0.2,
+   "train": 0.7000000000000001,
+   "dlrm": 0.09999999999999998,
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 64.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.454547026831934
+  },
+  {
+   "serve": 0.2,
+   "train": 0.8,
+   "dlrm": 0.0,
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 16.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.479063691144448
+  },
+  {
+   "serve": 0.30000000000000004,
+   "train": 0.0,
+   "dlrm": 0.7,
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.3873212555285876
+  },
+  {
+   "serve": 0.30000000000000004,
+   "train": 0.09999999999999999,
+   "dlrm": 0.6,
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.3963089856633981
+  },
+  {
+   "serve": 0.30000000000000004,
+   "train": 0.19999999999999998,
+   "dlrm": 0.5,
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.4053549426095218
+  },
+  {
+   "serve": 0.30000000000000004,
+   "train": 0.3,
+   "dlrm": 0.39999999999999997,
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.4144595035880705
+  },
+  {
+   "serve": 0.30000000000000004,
+   "train": 0.39999999999999997,
+   "dlrm": 0.3,
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.4236230482639745
+  },
+  {
+   "serve": 0.30000000000000004,
+   "train": 0.49999999999999994,
+   "dlrm": 0.2,
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.4328459587618159
+  },
+  {
+   "serve": 0.30000000000000004,
+   "train": 0.6,
+   "dlrm": 0.09999999999999998,
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 64.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.4476456472368144
+  },
+  {
+   "serve": 0.30000000000000004,
+   "train": 0.7,
+   "dlrm": 0.0,
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 16.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.47172462658209
+  },
+  {
+   "serve": 0.4,
+   "train": 0.0,
+   "dlrm": 0.6,
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.3897638400423529
+  },
+  {
+   "serve": 0.4,
+   "train": 0.09999999999999999,
+   "dlrm": 0.5,
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.3987673944070262
+  },
+  {
+   "serve": 0.4,
+   "train": 0.19999999999999998,
+   "dlrm": 0.4,
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.4078292780999366
+  },
+  {
+   "serve": 0.4,
+   "train": 0.3,
+   "dlrm": 0.3,
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.4169498690063496
+  },
+  {
+   "serve": 0.4,
+   "train": 0.39999999999999997,
+   "dlrm": 0.2,
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.426129547459652
+  },
+  {
+   "serve": 0.4,
+   "train": 0.49999999999999994,
+   "dlrm": 0.10000000000000003,
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 64.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.4407770125715165
+  },
+  {
+   "serve": 0.4,
+   "train": 0.6,
+   "dlrm": 0.0,
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 16.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.464421978212607
+  },
+  {
+   "serve": 0.5,
+   "train": 0.0,
+   "dlrm": 0.5,
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.392210725087868
+  },
+  {
+   "serve": 0.5,
+   "train": 0.1,
+   "dlrm": 0.4,
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.4012301315433044
+  },
+  {
+   "serve": 0.5,
+   "train": 0.2,
+   "dlrm": 0.3,
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.410307970024398
+  },
+  {
+   "serve": 0.5,
+   "train": 0.30000000000000004,
+   "dlrm": 0.19999999999999996,
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.419444619081737
+  },
+  {
+   "serve": 0.5,
+   "train": 0.4,
+   "dlrm": 0.09999999999999998,
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 64.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.4339409674713897
+  },
+  {
+   "serve": 0.5,
+   "train": 0.5,
+   "dlrm": 0.0,
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 16.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.4571555653400674
+  },
+  {
+   "serve": 0.6000000000000001,
+   "train": 0.0,
+   "dlrm": 0.3999999999999999,
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.394661918236856
+  },
+  {
+   "serve": 0.6000000000000001,
+   "train": 0.09999999999999998,
+   "dlrm": 0.29999999999999993,
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.4036972046930087
+  },
+  {
+   "serve": 0.6000000000000001,
+   "train": 0.19999999999999996,
+   "dlrm": 0.19999999999999996,
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.4127910260530525
+  },
+  {
+   "serve": 0.6000000000000001,
+   "train": 0.29999999999999993,
+   "dlrm": 0.09999999999999998,
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 64.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.427137357308941
+  },
+  {
+   "serve": 0.6000000000000001,
+   "train": 0.3999999999999999,
+   "dlrm": 0.0,
+   "design": {
+    "tflops": 1400.0,
+    "sram_mb": 16.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 1800.0
+   },
+   "gain": 1.4499378657206194
+  },
+  {
+   "serve": 0.7000000000000001,
+   "train": 0.0,
+   "dlrm": 0.29999999999999993,
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.3971174270743714
+  },
+  {
+   "serve": 0.7000000000000001,
+   "train": 0.09999999999999998,
+   "dlrm": 0.19999999999999996,
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.406168621490333
+  },
+  {
+   "serve": 0.7000000000000001,
+   "train": 0.19999999999999996,
+   "dlrm": 0.09999999999999998,
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 64.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.4203660281903376
+  },
+  {
+   "serve": 0.7000000000000001,
+   "train": 0.29999999999999993,
+   "dlrm": 0.0,
+   "design": {
+    "tflops": 1400.0,
+    "sram_mb": 16.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 1800.0
+   },
+   "gain": 1.4435138566193413
+  },
+  {
+   "serve": 0.8,
+   "train": 0.0,
+   "dlrm": 0.19999999999999996,
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 128.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.3995772591988225
+  },
+  {
+   "serve": 0.8,
+   "train": 0.09999999999999998,
+   "dlrm": 0.09999999999999998,
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 64.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.4136268269519259
+  },
+  {
+   "serve": 0.8,
+   "train": 0.19999999999999996,
+   "dlrm": 0.0,
+   "design": {
+    "tflops": 1400.0,
+    "sram_mb": 16.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 1800.0
+   },
+   "gain": 1.437118309353504
+  },
+  {
+   "serve": 0.9,
+   "train": 0.0,
+   "dlrm": 0.09999999999999998,
+   "design": {
+    "tflops": 1600.0,
+    "sram_mb": 64.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 450.0
+   },
+   "gain": 1.4069196011567664
+  },
+  {
+   "serve": 0.9,
+   "train": 0.09999999999999998,
+   "dlrm": 0.0,
+   "design": {
+    "tflops": 1400.0,
+    "sram_mb": 16.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 1800.0
+   },
+   "gain": 1.4307510978217794
+  },
+  {
+   "serve": 1.0,
+   "train": 0.0,
+   "dlrm": 0.0,
+   "design": {
+    "tflops": 1400.0,
+    "sram_mb": 16.0,
+    "hbm_stacks": 8.0,
+    "link_gbps": 1800.0
+   },
+   "gain": 1.4244120964815372
+  }
+ ]
+}

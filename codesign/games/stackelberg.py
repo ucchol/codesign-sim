@@ -147,48 +147,41 @@ def _work_per_dollar(throughput_per_dev, design, flops_rate, hbm_rate, params):
     return throughput_per_dev * 3600.0 / tco
 
 
-def payoff_table(w: Workload, F, S, H, L, params: ppa.PPAParams | None = None) -> PayoffTable:
-    """Evaluate every (design, config) pair for one workload with broadcasting."""
-    params = params or ppa.PPAParams()
-    col = lambda x: np.asarray(x, dtype=float).reshape(-1, 1)
-    F, S, H, L = col(F), col(S), col(H), col(L)
-    design = ppa.evaluate(F, S, H, L, params=params)
-    hw = ppa.to_accelerator(F, S, H, L)
+def throughput_table(w: Workload, hw, n_d: int = 1):
+    """Throughput per device of every configuration on ``hw`` (fields shaped (n_d, 1)).
+
+    Returns (configs, throughput, feasible, flops_rate, hbm_rate), arrays of shape (n_d, n_configs).
+    """
     cfgs = w.configs()
-    n_d, n_c = F.shape[0], len(cfgs)
-    uf = np.full((n_d, n_c), -np.inf)
-    ul = np.full((n_d, n_c), -np.inf)
+    n_c = len(cfgs)
+    thr = np.zeros((n_d, n_c))
     ok = np.zeros((n_d, n_c), dtype=bool)
+    fr = np.zeros((n_d, n_c))
+    hr = np.zeros((n_d, n_c))
     p = w.params
 
-    def fill(idx, thr, feas, flops_rate, hbm_rate):
-        thr = np.broadcast_to(thr, (n_d, len(idx)))
-        feas = np.broadcast_to(feas, (n_d, len(idx))) & (thr > 0)
-        wpd = _work_per_dollar(thr, design, flops_rate, hbm_rate, params)
-        with np.errstate(divide="ignore", invalid="ignore"):
-            uf[:, idx] = np.where(feas, np.log(thr), -np.inf)
-            ul[:, idx] = np.where(feas, np.log(wpd), -np.inf)
-        ok[:, idx] = feas
+    def put(idx, t, f, a, b):
+        thr[:, idx] = np.broadcast_to(t, (n_d, len(idx)))
+        ok[:, idx] = np.broadcast_to(f, (n_d, len(idx))) & (thr[:, idx] > 0)
+        fr[:, idx] = np.broadcast_to(a, (n_d, len(idx)))
+        hr[:, idx] = np.broadcast_to(b, (n_d, len(idx)))
 
     if w.kind == "llm_serve":
         for wq in sorted({c["wq"] for c in cfgs}):
             idx = [i for i, c in enumerate(cfgs) if c["wq"] == wq]
             tp = np.array([cfgs[i]["tp"] for i in idx], float)[None, :]
             bt = np.array([cfgs[i]["batch"] for i in idx], float)[None, :]
-            r = inference.serve(w.model, hw, batch=bt, prompt=p["prompt"], gen=p["gen"], tp=tp, wq=wq,
-                                kvq=wq)
+            r = inference.serve(w.model, hw, batch=bt, prompt=p["prompt"], gen=p["gen"], tp=tp, wq=wq, kvq=wq)
             feas = r["fits"] & (r["tpot_s"] <= p["slo_tpot"]) & (r["ttft_s"] <= p["slo_ttft"])
-            fill(idx, r["throughput_per_device"], feas, r["flops_rate"], r["hbm_rate"])
+            put(idx, r["throughput_per_device"], feas, r["flops_rate"], r["hbm_rate"])
     elif w.kind == "llm_train":
         for rc in sorted({c["recompute"] for c in cfgs}):
             idx = [i for i, c in enumerate(cfgs) if c["recompute"] == rc]
             g = lambda k: np.array([cfgs[i][k] for i in idx], float)[None, :]
             r = training.train_step(w.model, hw, seq=p["seq"], global_batch=p["global_batch"],
                                     tp=g("tp"), pp=g("pp"), dp=g("dp"), mbs=g("mbs"), vpp=1, recompute=rc)
-            thr = r["tokens_per_s_per_device"]
-            flops_rate = r["hw_flops_per_step"] / r["step_time_s"] / r["devices"]
-            hbm_rate = 0.0 * thr
-            fill(idx, thr, r["fits"], flops_rate, hbm_rate)
+            t = r["tokens_per_s_per_device"]
+            put(idx, t, r["fits"], r["hw_flops_per_step"] / r["step_time_s"] / r["devices"], 0.0 * t)
     elif w.kind == "dlrm":
         for e in sorted({c["emb_dtype"] for c in cfgs}):
             for n in sorted({c["n_dev"] for c in cfgs}):
@@ -196,7 +189,24 @@ def payoff_table(w: Workload, F, S, H, L, params: ppa.PPAParams | None = None) -
                 bt = np.array([cfgs[i]["batch"] for i in idx], float)[None, :]
                 r = dlrm_mod.infer(w.model, hw, batch=bt, n_dev=n, emb_dtype=e)
                 feas = r["fits"] & (r["latency_s"] <= p["slo_latency"])
-                fill(idx, r["throughput_per_device"], feas, r["flops_rate"], r["hbm_rate"])
+                put(idx, r["throughput_per_device"], feas, r["flops_rate"], r["hbm_rate"])
+    else:
+        raise ValueError(w.kind)
+    return cfgs, thr, ok, fr, hr
+
+
+def payoff_table(w: Workload, F, S, H, L, params: ppa.PPAParams | None = None) -> PayoffTable:
+    """Evaluate every (design, config) pair for one workload with broadcasting."""
+    params = params or ppa.PPAParams()
+    col = lambda x: np.asarray(x, dtype=float).reshape(-1, 1)
+    F, S, H, L = col(F), col(S), col(H), col(L)
+    design = ppa.evaluate(F, S, H, L, params=params)
+    hw = ppa.to_accelerator(F, S, H, L)
+    cfgs, thr, ok, fr, hr = throughput_table(w, hw, F.shape[0])
+    wpd = _work_per_dollar(thr, design, fr, hr, params)
+    with np.errstate(divide="ignore", invalid="ignore"):
+        uf = np.where(ok, np.log(thr), -np.inf)
+        ul = np.where(ok, np.log(wpd), -np.inf)
     return PayoffTable(uf, ul, ok, cfgs)
 
 

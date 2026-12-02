@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "codesign-sim"
+version = "0.1.0"
+description = "Performance, PPA and game theoretic co-design of AI accelerators and the software that runs on them"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [{ name = "Asif" }]
+dependencies = ["numpy>=1.24", "scipy>=1.11"]
+
+[project.optional-dependencies]
+validate = ["torch>=2.2"]
+figures = ["matplotlib>=3.7"]
+dev = ["pytest>=7", "torch>=2.2", "matplotlib>=3.7"]
+
+[tool.setuptools.packages.find]
+include = ["codesign*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
